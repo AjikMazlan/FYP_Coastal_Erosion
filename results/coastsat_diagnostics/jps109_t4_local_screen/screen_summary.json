@@ -1,0 +1,271 @@
+{
+  "screen_only": true,
+  "buffer_m": 100,
+  "intersection_qc": {
+    "along_dist": 25,
+    "min_points": 3,
+    "max_std": 15,
+    "max_range": 40,
+    "min_chainage": 0,
+    "multiple_inter": "nan",
+    "auto_prc": 0.1
+  },
+  "reference_comparison": {
+    "original_reference_sha256": "aae2a28a9a1889e6e485b6f5ec72b4fc17e99bc79cb9dbdcfc26bb3dfa3b40c1",
+    "saved_reference_sha256": "aae2a28a9a1889e6e485b6f5ec72b4fc17e99bc79cb9dbdcfc26bb3dfa3b40c1",
+    "saved_reference_length_m": 2648.2906814370845,
+    "local_guide_reference_length_m": 616.7684548227854,
+    "local_guide_northing_bounds": [
+      524760.0,
+      525340.0
+    ],
+    "actual_transects": {
+      "1": {
+        "crossing_utm": [
+          325018.8044325239,
+          526654.2461209847
+        ],
+        "within_guide_northings": false,
+        "distance_to_local_reference_m": 1342.9545256696836
+      },
+      "2": {
+        "crossing_utm": [
+          325093.348528516,
+          526068.9560291017
+        ],
+        "within_guide_northings": false,
+        "distance_to_local_reference_m": 756.333397593571
+      },
+      "3": {
+        "crossing_utm": [
+          325232.7662291206,
+          525459.7433765751
+        ],
+        "within_guide_northings": false,
+        "distance_to_local_reference_m": 134.95005917548045
+      },
+      "4": {
+        "crossing_utm": [
+          325402.5236473271,
+          524884.3788716691
+        ],
+        "within_guide_northings": true,
+        "distance_to_local_reference_m": 47.75449360738768
+      },
+      "5": {
+        "crossing_utm": [
+          325518.8189013029,
+          524540.4029286762
+        ],
+        "within_guide_northings": false,
+        "distance_to_local_reference_m": 220.88506919494566
+      }
+    },
+    "local_transect_crossings_utm": {
+      "1": [
+        325305.0,
+        525310.0
+      ],
+      "2": [
+        325339.02192242834,
+        525177.934232715
+      ],
+      "3": [
+        325392.01096121414,
+        525048.9671163575
+      ],
+      "4": [
+        325445.0,
+        524920.0
+      ],
+      "5": [
+        325480.73662056524,
+        524788.5267588695
+      ]
+    }
+  },
+  "archive": {
+    "2020": {
+      "metadata": "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2020\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2020_metadata.pkl",
+      "frozen_extraction": "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2020\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2020_output.pkl",
+      "original_measurements": "results/shoreline_pipeline/monthly_v1/roi_c9_jps_109_t4_beach/2020/measurements.csv",
+      "local_extraction": "results/coastsat_diagnostics/jps109_t4_local_screen/extraction/ROI_C9_JPS_109_T4_BEACH_FAST_V1_2020/ROI_C9_JPS_109_T4_BEACH_FAST_V1_2020_output.pkl",
+      "local_measurements": "results/coastsat_diagnostics/jps109_t4_local_screen/2020/measurements.csv",
+      "local_measurements_sha256": "12c76eea378df183f0bd87259406fb7075cafd95a9e93ab83bdc0a7ddf1853bb"
+    },
+    "2021": {
+      "metadata": "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2021\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2021_metadata.pkl",
+      "frozen_extraction": "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2021\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2021_output.pkl",
+      "original_measurements": "results/shoreline_pipeline/monthly_v1/roi_c9_jps_109_t4_beach/2021/measurements.csv",
+      "local_extraction": "results/coastsat_diagnostics/jps109_t4_local_screen/extraction/ROI_C9_JPS_109_T4_BEACH_FAST_V1_2021/ROI_C9_JPS_109_T4_BEACH_FAST_V1_2021_output.pkl",
+      "local_measurements": "results/coastsat_diagnostics/jps109_t4_local_screen/2021/measurements.csv",
+      "local_measurements_sha256": "f295cb32ca9d66f338e5fb30067e3429d8a7a7ca71422b7aee1c3e94f6cb8300"
+    },
+    "2022": {
+      "metadata": "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2022\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2022_metadata.pkl",
+      "frozen_extraction": "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2022\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2022_output.pkl",
+      "original_measurements": "results/shoreline_pipeline/monthly_v1/roi_c9_jps_109_t4_beach/2022/measurements.csv",
+      "local_extraction": "results/coastsat_diagnostics/jps109_t4_local_screen/extraction/ROI_C9_JPS_109_T4_BEACH_FAST_V1_2022/ROI_C9_JPS_109_T4_BEACH_FAST_V1_2022_output.pkl",
+      "local_measurements": "results/coastsat_diagnostics/jps109_t4_local_screen/2022/measurements.csv",
+      "local_measurements_sha256": "29aa7a01efed8275e336c3dd41e19d7eafd78abbb9aaeb8bf6ef491e63b1b448"
+    },
+    "2023": {
+      "metadata": "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2023\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2023_metadata.pkl",
+      "frozen_extraction": "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2023\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2023_output.pkl",
+      "original_measurements": "results/shoreline_pipeline/monthly_v1/roi_c9_jps_109_t4_beach/2023/measurements.csv",
+      "local_extraction": "results/coastsat_diagnostics/jps109_t4_local_screen/extraction/ROI_C9_JPS_109_T4_BEACH_FAST_V1_2023/ROI_C9_JPS_109_T4_BEACH_FAST_V1_2023_output.pkl",
+      "local_measurements": "results/coastsat_diagnostics/jps109_t4_local_screen/2023/measurements.csv",
+      "local_measurements_sha256": "4360dd3166d9098fcacffa2cea01f5d08cedf35bdd0b387f0c8e509c0eb7c135"
+    },
+    "2024": {
+      "metadata": "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2024\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2024_metadata.pkl",
+      "frozen_extraction": "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2024\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2024_output.pkl",
+      "original_measurements": "results/shoreline_pipeline/monthly_v1/roi_c9_jps_109_t4_beach/2024/measurements.csv",
+      "local_extraction": "results/coastsat_diagnostics/jps109_t4_local_screen/extraction/ROI_C9_JPS_109_T4_BEACH_FAST_V1_2024/ROI_C9_JPS_109_T4_BEACH_FAST_V1_2024_output.pkl",
+      "local_measurements": "results/coastsat_diagnostics/jps109_t4_local_screen/2024/measurements.csv",
+      "local_measurements_sha256": "70159d1e62e8504e45f90668eea95aa1ec563493f24bd653222150b309290f04"
+    },
+    "2025": {
+      "metadata": "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2025\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2025_metadata.pkl",
+      "frozen_extraction": "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2025\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2025_output.pkl",
+      "original_measurements": "results/shoreline_pipeline/monthly_v1/roi_c9_jps_109_t4_beach/2025/measurements.csv",
+      "local_extraction": "results/coastsat_diagnostics/jps109_t4_local_screen/extraction/ROI_C9_JPS_109_T4_BEACH_FAST_V1_2025/ROI_C9_JPS_109_T4_BEACH_FAST_V1_2025_output.pkl",
+      "local_measurements": "results/coastsat_diagnostics/jps109_t4_local_screen/2025/measurements.csv",
+      "local_measurements_sha256": "b0f62f631c3a992b7380428979f06f30ff54eaee190372f083872642e3d9b2d3"
+    }
+  },
+  "frozen_contour_prescreen": {
+    "2020": {
+      "1": 12,
+      "2": 12,
+      "3": 12,
+      "4": 12,
+      "5": 12
+    },
+    "2021": {
+      "1": 11,
+      "2": 11,
+      "3": 11,
+      "4": 11,
+      "5": 11
+    },
+    "2022": {
+      "1": 11,
+      "2": 11,
+      "3": 11,
+      "4": 11,
+      "5": 11
+    },
+    "2023": {
+      "1": 9,
+      "2": 9,
+      "3": 9,
+      "4": 9,
+      "5": 9
+    },
+    "2024": {
+      "1": 7,
+      "2": 8,
+      "3": 8,
+      "4": 8,
+      "5": 8
+    },
+    "2025": {
+      "1": 10,
+      "2": 10,
+      "3": 9,
+      "4": 9,
+      "5": 9
+    }
+  },
+  "new_reference_coverage": {
+    "2024": {
+      "1": 7,
+      "2": 8,
+      "3": 8,
+      "4": 8,
+      "5": 8
+    },
+    "2020": {
+      "1": 12,
+      "2": 12,
+      "3": 12,
+      "4": 12,
+      "5": 12
+    },
+    "2021": {
+      "1": 11,
+      "2": 11,
+      "3": 11,
+      "4": 11,
+      "5": 11
+    },
+    "2022": {
+      "1": 11,
+      "2": 11,
+      "3": 11,
+      "4": 11,
+      "5": 11
+    },
+    "2023": {
+      "1": 9,
+      "2": 9,
+      "3": 9,
+      "4": 9,
+      "5": 9
+    },
+    "2025": {
+      "1": 10,
+      "2": 10,
+      "3": 10,
+      "4": 10,
+      "5": 9
+    }
+  },
+  "2024_frozen_prescreen_note": "Counts from roi_c9_jps_109_progress.log before an earlier screening attempt replaced the derived raw output pickle. The original marker and source CSV remain intact.",
+  "coastsat_extraction_settings": {
+    "output_epsg": 32648,
+    "max_dist_ref": 100,
+    "cloud_thresh": 0.3,
+    "dist_clouds": 300,
+    "check_detection": false,
+    "adjust_detection": false,
+    "save_figure": false,
+    "min_beach_area": 1000,
+    "min_length_sl": 200,
+    "cloud_mask_issue": false,
+    "sand_color": "default",
+    "pan_off": false,
+    "s2cloudless_prob": 40
+  },
+  "archive_sha256": {
+    "D:\\FYP_Coastal_Erosion\\data\\coastsat\\roi_c9_jps_109_seed_2024\\reference.geojson": "aae2a28a9a1889e6e485b6f5ec72b4fc17e99bc79cb9dbdcfc26bb3dfa3b40c1",
+    "D:\\FYP_Coastal_Erosion\\data\\coastsat\\roi_c9_jps_109_t4_beach_seed_2024\\reference.geojson": "aae2a28a9a1889e6e485b6f5ec72b4fc17e99bc79cb9dbdcfc26bb3dfa3b40c1",
+    "D:\\FYP_Coastal_Erosion\\data\\coastsat\\roi_c9_jps_109_t4_beach_seed_2024\\transects_300m.geojson": "0dc927b5484004a08450df5295aa2052f981002c479b1a39b75fae1e79006007",
+    "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2020\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2020_output.pkl": "1672380a2f76f3d0fddc711dfb1a5f1e26228914ba059ddbbd9559fc21daea00",
+    "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2020\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2020_metadata.pkl": "a2c4ef71099d8e69634654dce40617d047b8cd203fef7ce67d6665b03438efa1",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c9_jps_109_t4_beach\\2020\\measurements.csv": "b5c36e51bf8a64e974942c919b64c36d9a59edc64e95e2420ab5400cee10db09",
+    "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2021\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2021_output.pkl": "7eb2a430dae64b8a03c849f8e3512b5e19be769d0acc428c9b6ecd50fa650dc3",
+    "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2021\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2021_metadata.pkl": "5fcbf5e577f4aff9cf7fb4b99e7522dfd2019ec731552d3cd6ac149f9549615f",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c9_jps_109_t4_beach\\2021\\measurements.csv": "5d50babc8833f6a25187bdb9ab31e091c7ec0e76f66933d9aeaf757910df6384",
+    "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2022\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2022_output.pkl": "b5455b9853fc2cd5d0a8033d9ef4bc3503179f587026aa9138f10c7996f793de",
+    "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2022\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2022_metadata.pkl": "b9f657a937d7fa1fd7c52f8dfe66c81fbb39cb11b76fc1a5368d1a3c2bc66969",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c9_jps_109_t4_beach\\2022\\measurements.csv": "a738c14ddc679f07aa87510bf5976bf3e5ebf0ccb083574e9f88dedefd2bf885",
+    "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2023\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2023_output.pkl": "64ea6ad051f449fcac6029c8c299b9fa3275c1554c21ec2f597615c18cf74e23",
+    "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2023\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2023_metadata.pkl": "9e9fd32713b8734a45eb9f8b7460f285fa519ca832f9ce807c4f2ae05856b7dc",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c9_jps_109_t4_beach\\2023\\measurements.csv": "46a8dcd10f17eb5a3a93e061c274f2f67157a98eac12c7ec71b97f826dec9807",
+    "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2024\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2024_output.pkl": "2dfb8b42a198d94426e111c74863d002c54cf46fa1f94bd4702fc893bfc72efb",
+    "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2024\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2024_metadata.pkl": "559480ade3c5daeeaeef93a71bd075c380169488a0b2c0ebf41bf4087a7a4848",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c9_jps_109_t4_beach\\2024\\measurements.csv": "ea772b19ca7d4889667821ec3af6e51613a5aa7ace8fb17783016d0cef1deabf",
+    "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2025\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2025_output.pkl": "00d3fb04fde6106e8788106a8ed5041e4f9fc94387b123876cfc447ba3c3ae69",
+    "D:\\CoastSat-master\\data\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2025\\ROI_C9_JPS_109_T4_BEACH_FAST_V1_2025_metadata.pkl": "44b063539a869c9b151f346b621ade40f685ad7633e94261087f7787278a8220",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c9_jps_109_t4_beach\\2025\\measurements.csv": "bdea8ccd198f3d71b9cdcd8709a125cf08e4b39ca7aaa6ea3d7b48cee9e1d808"
+  },
+  "conforming_coverage_transect_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ]
+}

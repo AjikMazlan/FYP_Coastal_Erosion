@@ -1,0 +1,61 @@
+{
+  "status": "ready",
+  "model_sha256": "e49d1e911ee8cff0120332390f0833eb8d86657fa41c567299736c6cce14a788",
+  "reference_year": 2024,
+  "holdout_year": 2025,
+  "qc_status": "UNVALIDATED",
+  "sources": [
+    {
+      "year": 2020,
+      "file": "D:\\FYP_Coastal_Erosion\\data\\coastsat\\roi_c12_jps_142_west_arc_t1_t3\\measurements_2020.csv",
+      "sha256": "90acc756c2ff1b304b0b0c25f83433baefda02637a974f5b4b4704ce2ba6453a",
+      "rows": 81,
+      "valid_rows": 68
+    },
+    {
+      "year": 2021,
+      "file": "D:\\FYP_Coastal_Erosion\\data\\coastsat\\roi_c12_jps_142_west_arc_t1_t3\\measurements_2021.csv",
+      "sha256": "e652b310c13b5b4abb88ce4f5b0305eaa7ead35b59759110fcae2bf7bcca2ba0",
+      "rows": 78,
+      "valid_rows": 69
+    },
+    {
+      "year": 2022,
+      "file": "D:\\FYP_Coastal_Erosion\\data\\coastsat\\roi_c12_jps_142_west_arc_t1_t3\\measurements_2022.csv",
+      "sha256": "c8490963b04b024c57181f5a6fc14f9d264b37ff943fff7fce5726e22400274f",
+      "rows": 78,
+      "valid_rows": 63
+    },
+    {
+      "year": 2023,
+      "file": "D:\\FYP_Coastal_Erosion\\data\\coastsat\\roi_c12_jps_142_west_arc_t1_t3\\measurements_2023.csv",
+      "sha256": "b08b00c7fd1c9c07970139dbaf82aed20e3442413ce72a2dbd41cbb1ec3d4514",
+      "rows": 84,
+      "valid_rows": 71
+    },
+    {
+      "year": 2024,
+      "file": "D:\\FYP_Coastal_Erosion\\data\\coastsat\\roi_c12_jps_142_west_arc_t1_t3\\measurements_2024.csv",
+      "sha256": "83bc702807b56937c13146b5894418d47457993b7e19e3b0ee437d2c8f9386a4",
+      "rows": 63,
+      "valid_rows": 55
+    },
+    {
+      "year": 2025,
+      "file": "D:\\FYP_Coastal_Erosion\\data\\coastsat\\roi_c12_jps_142_west_arc_t1_t3\\measurements_2025.csv",
+      "sha256": "6292f8d6498d19cb6ed63aa8d06b9eddc64861cf727b16cdce7282c40f4ac163",
+      "rows": 69,
+      "valid_rows": 54
+    }
+  ],
+  "site_id": "roi_c12_jps_142_west_arc_t1_t3",
+  "site": "Pantai Teluk Mak Nik (Lengkung Barat, T1-T3)",
+  "model": "results/shoreline_pipeline/monthly_v1/roi_c12_jps_142_west_arc_t1_t3/candidate_model.joblib",
+  "geometry": "results/shoreline_pipeline/monthly_v1/roi_c12_jps_142_west_arc_t1_t3/transects.geojson",
+  "geometry_sha256": "78325f24f3f70c61ddf149ba65627715cf1bf95392798e58a676048eac3e353b",
+  "transect_ids": [
+    1,
+    2,
+    3
+  ]
+}

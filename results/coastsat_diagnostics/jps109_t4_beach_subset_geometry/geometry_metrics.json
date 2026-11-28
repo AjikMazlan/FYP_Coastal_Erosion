@@ -1,0 +1,197 @@
+{
+  "site": "roi_c9_jps_109_t4_beach",
+  "source_reference_sha256": "aae2a28a9a1889e6e485b6f5ec72b4fc17e99bc79cb9dbdcfc26bb3dfa3b40c1",
+  "source_transects_sha256": "0dc927b5484004a08450df5295aa2052f981002c479b1a39b75fae1e79006007",
+  "offset_method": "Same-day CoastSat chainages projected along actual transects. Nearest distance to corresponding section of frozen reference, sampled every metre or less.",
+  "scenes": {
+    "2024-06-18": {
+      "source_file": "2024-06-18-03-36-51_S2_48NUL_ROI_C9_JPS_109_T4_BEACH_FAST_V1_2024_ms.tif",
+      "chainages_m": {
+        "1": 213.523993,
+        "4": 215.419661,
+        "5": 198.873292
+      },
+      "pairs": {
+        "T1-T4": {
+          "length_m": 1796.1825298096192,
+          "max_distance_to_reference_m": 134.03061477508962,
+          "median_distance_to_reference_m": 100.2903002659248,
+          "maximum_offset_utm": [
+            325246.966614187,
+            525903.5389178842
+          ],
+          "endpoints_utm": [
+            [
+              325081.8003938947,
+              526662.4196476182
+            ],
+            [
+              325463.787135034,
+              524907.3248325193
+            ]
+          ]
+        },
+        "T2-T4": {
+          "missing_same_day_valid": [
+            "2"
+          ]
+        },
+        "T4-T5": {
+          "length_m": 363.43546237205015,
+          "max_distance_to_reference_m": 65.41966099998115,
+          "median_distance_to_reference_m": 57.91646191342006,
+          "maximum_offset_utm": [
+            325463.787135034,
+            524907.3248325193
+          ],
+          "endpoints_utm": [
+            [
+              325463.787135034,
+              524907.3248325193
+            ],
+            [
+              325564.38025189773,
+              524558.0880072141
+            ]
+          ]
+        }
+      }
+    },
+    "2024-03-15": {
+      "source_file": "2024-03-15-03-36-48_S2_48NUL_ROI_C9_JPS_109_T4_BEACH_FAST_V1_2024_ms.tif",
+      "chainages_m": {
+        "1": 210.841651,
+        "2": 182.03403,
+        "4": 207.321644,
+        "5": 176.450791
+      },
+      "pairs": {
+        "T1-T4": {
+          "length_m": 1797.581576169275,
+          "max_distance_to_reference_m": 129.1208611414187,
+          "median_distance_to_reference_m": 95.08859714467903,
+          "maximum_offset_utm": [
+            325242.29674666683,
+            525901.5600158451
+          ],
+          "endpoints_utm": [
+            [
+              325079.1403483744,
+              526662.0745151298
+            ],
+            [
+              325456.20359275717,
+              524904.4844512301
+            ]
+          ]
+        },
+        "T2-T4": {
+          "length_m": 1217.5941166824778,
+          "max_distance_to_reference_m": 70.79570314689893,
+          "median_distance_to_reference_m": 60.92692898727686,
+          "maximum_offset_utm": [
+            325407.74076809094,
+            525075.6984738675
+          ],
+          "endpoints_utm": [
+            [
+              325124.5871857712,
+              526076.0500668051
+            ],
+            [
+              325456.20359275717,
+              524904.4844512301
+            ]
+          ]
+        },
+        "T4-T5": {
+          "length_m": 365.0946957928016,
+          "max_distance_to_reference_m": 57.32164400000587,
+          "median_distance_to_reference_m": 42.69691031787371,
+          "maximum_offset_utm": [
+            325456.20359275717,
+            524904.4844512301
+          ],
+          "endpoints_utm": [
+            [
+              325456.20359275717,
+              524904.4844512301
+            ],
+            [
+              325543.47723130166,
+              524549.9742977631
+            ]
+          ]
+        }
+      }
+    },
+    "2024-04-04": {
+      "source_file": "2024-04-04-03-36-46_S2_48NUL_ROI_C9_JPS_109_T4_BEACH_FAST_V1_2024_ms.tif",
+      "chainages_m": {
+        "1": 217.339,
+        "2": 197.856588,
+        "4": 213.378989,
+        "5": 186.533649
+      },
+      "pairs": {
+        "T1-T4": {
+          "length_m": 1796.160008142434,
+          "max_distance_to_reference_m": 135.34026900571567,
+          "median_distance_to_reference_m": 101.36839895814101,
+          "maximum_offset_utm": [
+            325248.2877572177,
+            525903.5080540639
+          ],
+          "endpoints_utm": [
+            [
+              325085.5836893435,
+              526662.9105182303
+            ],
+            [
+              325461.87610886735,
+              524906.609066355
+            ]
+          ]
+        },
+        "T2-T4": {
+          "length_m": 1216.3030994996693,
+          "max_distance_to_reference_m": 78.2609016838532,
+          "median_distance_to_reference_m": 70.817102724148,
+          "maximum_offset_utm": [
+            325415.06503037637,
+            525077.201718158
+          ],
+          "endpoints_utm": [
+            [
+              325140.0168855705,
+              526079.5540225364
+            ],
+            [
+              325461.87610886735,
+              524906.609066355
+            ]
+          ]
+        },
+        "T4-T5": {
+          "length_m": 364.5276485617376,
+          "max_distance_to_reference_m": 63.37898900001676,
+          "median_distance_to_reference_m": 50.74622304428596,
+          "maximum_offset_utm": [
+            325461.87610886735,
+            524906.609066355
+          ],
+          "endpoints_utm": [
+            [
+              325461.87610886735,
+              524906.609066355
+            ],
+            [
+              325552.87681560504,
+              524553.622837248
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

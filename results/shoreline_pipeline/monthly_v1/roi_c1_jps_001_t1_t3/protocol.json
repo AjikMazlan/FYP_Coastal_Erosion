@@ -1,0 +1,72 @@
+{
+  "version": "monthly_v1",
+  "batch": {
+    "coastsat_root": "D:/CoastSat-master",
+    "years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "min_months_per_year": 6,
+    "jump_flag_m": 40
+  },
+  "site": {
+    "id": "roi_c1_jps_001_t1_t3",
+    "name": "Pantai Teluk Budu (Barat JPS 001, T1-T3)",
+    "input_prefix": "ROI_C1_JPS_001_FAST_V1",
+    "base_config": "configs/coastsat/jps_batch_2024_v1/roi_c1_jps_001.json",
+    "reference": "data/coastsat/roi_c1_jps_001_seed_2024/reference.geojson",
+    "transects": "data/coastsat/roi_c1_jps_001_t1_t3/transects_300m.geojson",
+    "existing_inputs": {
+      "2024": "JPS_BATCH_ROI_C1_JPS_001_2024_V1"
+    },
+    "existing_measurements": {
+      "2020": "data/coastsat/roi_c1_jps_001_t1_t3/measurements_2020.csv",
+      "2021": "data/coastsat/roi_c1_jps_001_t1_t3/measurements_2021.csv",
+      "2022": "data/coastsat/roi_c1_jps_001_t1_t3/measurements_2022.csv",
+      "2023": "data/coastsat/roi_c1_jps_001_t1_t3/measurements_2023.csv",
+      "2024": "data/coastsat/roi_c1_jps_001_t1_t3/measurements_2024.csv",
+      "2025": "data/coastsat/roi_c1_jps_001_t1_t3/measurements_2025.csv"
+    },
+    "subset_reason": "T4 dikeluarkan kerana liputan di bawah enam bulan pada 2020-2024. T5 dikeluarkan kerana sambungan T3-T5 memintas selekoh melalui air cetek dan melintasi kawasan pangkal pemecah ombak.",
+    "review_audit": "data/coastsat/roi_c1_jps_001_t1_t3/subset_record.json"
+  },
+  "base_config": {
+    "site_id": "JPS_BATCH_ROI_C1_JPS_001",
+    "site_name": "ROI_C1_JPS_001 - Besut",
+    "sitename": "JPS_BATCH_ROI_C1_JPS_001_2024_V1",
+    "earth_engine_project": "coastal-erosion-fyp",
+    "roi_file": "roi_c1_jps_001.geojson",
+    "dates": [
+      "2024-01-01",
+      "2025-01-01"
+    ],
+    "sat_list": [
+      "L8",
+      "S2"
+    ],
+    "output_epsg": 32648,
+    "jps_station_ids": [
+      1,
+      2
+    ],
+    "source_roi_id": "ROI_C1_JPS_001",
+    "status": "draft_roi_requires_satellite_image_review",
+    "download_enabled": false,
+    "notes": "Availability check only. ROI geometry remains a draft. JPS stations locate the area; they are not CoastSat transects. This batch does not reuse or overwrite existing Merang/Bukit Keluang folders."
+  },
+  "intersection_qc": {
+    "along_dist": 25,
+    "min_points": 3,
+    "max_std": 15,
+    "max_range": 40,
+    "min_chainage": 0,
+    "multiple_inter": "nan",
+    "auto_prc": 0.1
+  },
+  "reference_sha256": "909a35fc309fd580ca44340c6049e0e7bf62d35bc676d253f554f5e3bf30b19d",
+  "transects_sha256": "0ae937856c46eebcf412b11f2f71efb8d24668b739389952155d3591b929984d"
+}

@@ -1,0 +1,63 @@
+{
+  "status": "ready",
+  "model_sha256": "5f3bb8871498aefe83fb46a029a4a909296d886db29b9018f8c0802d8b10176c",
+  "reference_year": 2024,
+  "holdout_year": 2025,
+  "qc_status": "UNVALIDATED",
+  "sources": [
+    {
+      "year": 2020,
+      "file": "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c9_jps_109_t4_local\\2020\\measurements.csv",
+      "sha256": "8b25fecfc36d161772adaef2490526c84edd2d6b560b6062514e64fde8cc32d0",
+      "rows": 160,
+      "valid_rows": 146
+    },
+    {
+      "year": 2021,
+      "file": "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c9_jps_109_t4_local\\2021\\measurements.csv",
+      "sha256": "d945ba5d1f3290b82813cbc4e90953770ae49f790c67f35fb9f7fee5cc6a8cc2",
+      "rows": 105,
+      "valid_rows": 100
+    },
+    {
+      "year": 2022,
+      "file": "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c9_jps_109_t4_local\\2022\\measurements.csv",
+      "sha256": "baf354a78417d40596d2d8774894f9ed4b7afa7b2ad71c844b494831eaac06d0",
+      "rows": 125,
+      "valid_rows": 114
+    },
+    {
+      "year": 2023,
+      "file": "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c9_jps_109_t4_local\\2023\\measurements.csv",
+      "sha256": "571d9ec3514fd9f14cb1308cb1092ffeab55a3c9943d843012542db5cb716a46",
+      "rows": 150,
+      "valid_rows": 123
+    },
+    {
+      "year": 2024,
+      "file": "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c9_jps_109_t4_local\\2024\\measurements.csv",
+      "sha256": "31212b18a8ac68ae18d7346210e4722615aea8a02328ab85556e7795f5f46a93",
+      "rows": 75,
+      "valid_rows": 60
+    },
+    {
+      "year": 2025,
+      "file": "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c9_jps_109_t4_local\\2025\\measurements.csv",
+      "sha256": "37b44d43992f3e565e7af3923cb40c909541a5a6a8f9cc9419a5b2447e396f6f",
+      "rows": 90,
+      "valid_rows": 81
+    }
+  ],
+  "site_id": "roi_c9_jps_109_t4_local",
+  "site": "Pantai Teluk Lipat (Segmen T4 Setempat)",
+  "model": "results/shoreline_pipeline/monthly_v1/roi_c9_jps_109_t4_local/candidate_model.joblib",
+  "geometry": "results/shoreline_pipeline/monthly_v1/roi_c9_jps_109_t4_local/transects.geojson",
+  "geometry_sha256": "d45829aae1a5b040434270daf3fa7d55f24f4cc455a67b6261bc05f10ecfe8f9",
+  "transect_ids": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

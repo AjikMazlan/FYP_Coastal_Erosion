@@ -1,0 +1,178 @@
+{
+  "site": "roi_c12_jps_142_west_arc",
+  "threshold": 6,
+  "coverage_months": {
+    "2020": {
+      "1": 12,
+      "2": 12,
+      "3": 11,
+      "4": 12,
+      "5": 7
+    },
+    "2021": {
+      "1": 8,
+      "2": 8,
+      "3": 9,
+      "4": 10,
+      "5": 4
+    },
+    "2022": {
+      "1": 8,
+      "2": 8,
+      "3": 8,
+      "4": 8,
+      "5": 3
+    },
+    "2023": {
+      "1": 10,
+      "2": 10,
+      "3": 10,
+      "4": 10,
+      "5": 4
+    },
+    "2024": {
+      "1": 10,
+      "2": 10,
+      "3": 10,
+      "4": 11,
+      "5": 1
+    },
+    "2025": {
+      "1": 10,
+      "2": 9,
+      "3": 7,
+      "4": 9,
+      "5": 0
+    }
+  },
+  "method": "Actual transects from registered input; scene-specific positions from valid 2024 CoastSat measurements. Reference offsets at 1 m or finer to the section of the registered reference between the transects; contour offsets to nearest cached CoastSat point.",
+  "assessment": {
+    "status": "GEOMETRY FAIL",
+    "failed_connection": "T3-T4",
+    "reason": "The measured chord crosses water and bypasses the northern bend of the western sandy arc in both scenes. T4 is on the opposite side of the indentation.",
+    "same_western_segment": [
+      "T1-T2",
+      "T2-T3"
+    ]
+  },
+  "scenes": {
+    "2024-06-18": {
+      "source_file": "2024-06-18-03-37-06_S2_48NUK_ROI_C12_JPS_142_WEST_ARC_FAST_V1_2024_ms.tif",
+      "valid_chainage_m": {
+        "1": 190.750781,
+        "2": 203.419643,
+        "3": 215.440511,
+        "4": 179.221447
+      },
+      "observed_utm": {
+        "1": [
+          330970.0970235604,
+          473401.2731033318
+        ],
+        "2": [
+          330992.27214044693,
+          473654.412353804
+        ],
+        "3": [
+          331092.4598276699,
+          473840.69346757885
+        ],
+        "4": [
+          331450.9310896161,
+          473913.1550351864
+        ]
+      },
+      "connections": {
+        "T1-T2": {
+          "length_m": 254.10866954622722,
+          "max_offset_to_registered_reference_m": 61.824696708703414,
+          "median_offset_to_registered_reference_m": 54.66328671397268,
+          "max_offset_to_nearest_extracted_point_m": 13.818875873885142,
+          "max_reference_offset_point_utm": [
+            330987.4892720989,
+            473599.8136919374
+          ]
+        },
+        "T2-T3": {
+          "length_m": 211.51412723572457,
+          "max_offset_to_registered_reference_m": 78.58223648644933,
+          "median_offset_to_registered_reference_m": 71.01755833788489,
+          "max_offset_to_nearest_extracted_point_m": 14.150104328920639,
+          "max_reference_offset_point_utm": [
+            331054.65315324615,
+            473770.3987076638
+          ]
+        },
+        "T3-T4": {
+          "length_m": 365.72164882795437,
+          "max_offset_to_registered_reference_m": 126.28602640772826,
+          "median_offset_to_registered_reference_m": 63.80014277075302,
+          "max_offset_to_nearest_extracted_point_m": 73.39676596565042,
+          "max_reference_offset_point_utm": [
+            331205.0942405765,
+            473863.4614464719
+          ]
+        }
+      }
+    },
+    "2024-09-11": {
+      "source_file": "2024-09-11-03-37-02_S2_48NUK_ROI_C12_JPS_142_WEST_ARC_FAST_V1_2024_ms.tif",
+      "valid_chainage_m": {
+        "1": 180.159301,
+        "2": 216.680342,
+        "3": 227.899308,
+        "4": 191.226272
+      },
+      "observed_utm": {
+        "1": [
+          330959.5115826527,
+          473400.9154870849
+        ],
+        "2": [
+          331004.94437631627,
+          473650.50587507733
+        ],
+        "3": [
+          331102.48495994275,
+          473833.29628260084
+        ],
+        "4": [
+          331459.1521952241,
+          473904.4069356292
+        ]
+      },
+      "connections": {
+        "T1-T2": {
+          "length_m": 253.69174310232597,
+          "max_offset_to_registered_reference_m": 69.95238192697738,
+          "median_offset_to_registered_reference_m": 56.56340409431141,
+          "max_offset_to_nearest_extracted_point_m": 9.96304210900646,
+          "max_reference_offset_point_utm": [
+            330995.6431744639,
+            473599.40863029147
+          ]
+        },
+        "T2-T3": {
+          "length_m": 207.1871099677944,
+          "max_offset_to_registered_reference_m": 91.1004654403107,
+          "median_offset_to_registered_reference_m": 83.55306670341498,
+          "max_offset_to_nearest_extracted_point_m": 9.765708935754192,
+          "max_reference_offset_point_utm": [
+            331065.9072410828,
+            473764.7498797795
+          ]
+        },
+        "T3-T4": {
+          "length_m": 363.6870106249862,
+          "max_offset_to_registered_reference_m": 134.05771169893228,
+          "median_offset_to_registered_reference_m": 60.60188542025279,
+          "max_offset_to_nearest_extracted_point_m": 69.13305891018209,
+          "max_reference_offset_point_utm": [
+            331202.4301742249,
+            473853.22289416374
+          ]
+        }
+      }
+    }
+  }
+}

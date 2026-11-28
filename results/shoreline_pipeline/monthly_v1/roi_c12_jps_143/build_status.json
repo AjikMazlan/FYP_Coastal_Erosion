@@ -1,0 +1,63 @@
+{
+  "status": "ready",
+  "model_sha256": "d18f3d88adffed2b086e3d032729c01b152cb2f381f41002e6fd84118355e8ee",
+  "reference_year": 2024,
+  "holdout_year": 2025,
+  "qc_status": "UNVALIDATED",
+  "sources": [
+    {
+      "year": 2020,
+      "file": "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c12_jps_143\\2020\\measurements.csv",
+      "sha256": "7ffd21cfa56a105eb619c4684bed3080f0384aa3a64c6c5ad20fce19214062c7",
+      "rows": 110,
+      "valid_rows": 90
+    },
+    {
+      "year": 2021,
+      "file": "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c12_jps_143\\2021\\measurements.csv",
+      "sha256": "b3a8623b538ff3e5defee80d439a99c0bcafdf21b51519bc24712bd572fb0ad2",
+      "rows": 140,
+      "valid_rows": 100
+    },
+    {
+      "year": 2022,
+      "file": "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c12_jps_143\\2022\\measurements.csv",
+      "sha256": "5a3bb1766e9617ab58b49bcdc9e787b6d751e2084e7b0b33c3e335bcfd4565ea",
+      "rows": 140,
+      "valid_rows": 112
+    },
+    {
+      "year": 2023,
+      "file": "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c12_jps_143\\2023\\measurements.csv",
+      "sha256": "ee3c4c095086d747f91a3b373f4ee09d1979b7064a18c11371a2a84cf977c9e9",
+      "rows": 140,
+      "valid_rows": 114
+    },
+    {
+      "year": 2024,
+      "file": "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c12_jps_143\\2024\\measurements.csv",
+      "sha256": "b0dd49210b35af8729a59067ea808e6ad31793f24b254a097865194c3b2c26ec",
+      "rows": 75,
+      "valid_rows": 57
+    },
+    {
+      "year": 2025,
+      "file": "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c12_jps_143\\2025\\measurements.csv",
+      "sha256": "75282a6d95d15ef466d4a4682bd906fae6fa75290e8c84bbaf782f3e84df5b9e",
+      "rows": 130,
+      "valid_rows": 112
+    }
+  ],
+  "site_id": "roi_c12_jps_143",
+  "site": "Utara Muara Sungai Kemaman",
+  "model": "results/shoreline_pipeline/monthly_v1/roi_c12_jps_143/candidate_model.joblib",
+  "geometry": "results/shoreline_pipeline/monthly_v1/roi_c12_jps_143/transects.geojson",
+  "geometry_sha256": "e3807d36f75bfcd7769c684d7e922dddf79d02941690b3971b8abf4ddb8683ae",
+  "transect_ids": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "year": 2020,
+    "file": "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083_south_guide\\2020\\measurements.csv",
+    "sha256": "12f7971c82460413cc5821e7c72b14b3f948af4f9259ae7f92277595453cded4",
+    "rows": 215,
+    "valid_rows": 177
+  },
+  {
+    "year": 2021,
+    "file": "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083_south_guide\\2021\\measurements.csv",
+    "sha256": "641e4b2126b6c07b59705ab28c9dbb621973c67f1aa267b0ca1c380517a9c22a",
+    "rows": 120,
+    "valid_rows": 102
+  },
+  {
+    "year": 2022,
+    "file": "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083_south_guide\\2022\\measurements.csv",
+    "sha256": "f82d610eae413a0513621c6b05aece06662fa82c59e8f28c64f4ccc2be6de6d8",
+    "rows": 245,
+    "valid_rows": 216
+  },
+  {
+    "year": 2023,
+    "file": "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083_south_guide\\2023\\measurements.csv",
+    "sha256": "f875bea5c60a90261f9bfc23d31421a339bc129a5205a4908d20d541b8db612b",
+    "rows": 200,
+    "valid_rows": 146
+  },
+  {
+    "year": 2024,
+    "file": "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083_south_guide\\2024\\measurements.csv",
+    "sha256": "040215536c37feaea3934a141e4c90d85bb930d4b8248f6f5a11ef79d3b29e54",
+    "rows": 160,
+    "valid_rows": 99
+  },
+  {
+    "year": 2025,
+    "file": "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083_south_guide\\2025\\measurements.csv",
+    "sha256": "8fed4facbf239e1bef1dc0f52a81e1304891265258979cfae6af45672bc08d58",
+    "rows": 235,
+    "valid_rows": 187
+  }
+]

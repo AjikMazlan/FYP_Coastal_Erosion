@@ -1,0 +1,3317 @@
+{
+  "registered": "roi_c8_jps_083_south_redraw",
+  "parent": "roi_c8_jps_083",
+  "original_reference_geometry_reused": true,
+  "reference_sha256": "f359784ebee22ccedb1196dca506dd14f01060edc94de698a770a84abcb1d009",
+  "geom": {
+    "1": {
+      "reference_crossing_utm": [
+        311252.6669723199,
+        557120.0226213956
+      ],
+      "same_number_guide_anchor_utm": [
+        312523.79338523885,
+        554885.0
+      ],
+      "same_number_guide_offset_m": 2571.2037017262,
+      "same_number_angle_difference_deg": 0.8350387364979194,
+      "nearest_guide": "P1",
+      "nearest_guide_offset_m": 2571.2037017262
+    },
+    "2": {
+      "reference_crossing_utm": [
+        311639.8577420786,
+        556424.2373175322
+      ],
+      "same_number_guide_anchor_utm": [
+        312618.3219961247,
+        554720.0
+      ],
+      "same_number_guide_offset_m": 1965.1506636681247,
+      "same_number_angle_difference_deg": 2.8399064883004517,
+      "nearest_guide": "P1",
+      "nearest_guide_offset_m": 1774.991194607117
+    },
+    "3": {
+      "reference_crossing_utm": [
+        311941.7074449933,
+        555660.8749733253
+      ],
+      "same_number_guide_anchor_utm": [
+        312702.0221526194,
+        554555.0
+      ],
+      "same_number_guide_offset_m": 1342.0275374446394,
+      "same_number_angle_difference_deg": 5.1486172461997874,
+      "nearest_guide": "P1",
+      "nearest_guide_offset_m": 969.951553462365
+    },
+    "4": {
+      "reference_crossing_utm": [
+        312464.2119800491,
+        554867.0656259619
+      ],
+      "same_number_guide_anchor_utm": [
+        312795.06873447634,
+        554390.0
+      ],
+      "same_number_guide_offset_m": 580.5667949724008,
+      "same_number_angle_difference_deg": 1.45071710442163,
+      "nearest_guide": "P1",
+      "nearest_guide_offset_m": 62.22206695800199
+    },
+    "5": {
+      "reference_crossing_utm": [
+        312778.8469128739,
+        554280.1739810118
+      ],
+      "same_number_guide_anchor_utm": [
+        312885.353693739,
+        554225.0
+      ],
+      "same_number_guide_offset_m": 119.9494166344183,
+      "same_number_angle_difference_deg": 0.74397285245878,
+      "nearest_guide": "P4",
+      "nearest_guide_offset_m": 111.01757492797137
+    }
+  },
+  "analysis": {
+    "2020": {
+      "identical_metadata_scene_keys": true,
+      "metadata_counts": [
+        89,
+        89
+      ],
+      "nonempty_count": [
+        43,
+        43
+      ],
+      "nonempty_matched": 43,
+      "QC_valid_months": {
+        "guide_on_original": {
+          "P1": 11,
+          "P2": 11,
+          "P3": 11,
+          "P4": 11,
+          "P5": 11
+        },
+        "guide_on_original_matched_only": {
+          "P1": 11,
+          "P2": 11,
+          "P3": 11,
+          "P4": 11,
+          "P5": 11
+        },
+        "registered_on_original": {
+          "1": 2,
+          "2": 1,
+          "3": 8,
+          "4": 11,
+          "5": 11
+        },
+        "registered_on_original_matched_only": {
+          "1": 2,
+          "2": 1,
+          "3": 8,
+          "4": 11,
+          "5": 11
+        },
+        "guide_on_redraw": {
+          "P1": 11,
+          "P2": 11,
+          "P3": 11,
+          "P4": 11,
+          "P5": 11
+        },
+        "guide_on_redraw_matched_only": {
+          "P1": 11,
+          "P2": 11,
+          "P3": 11,
+          "P4": 11,
+          "P5": 11
+        },
+        "registered_on_redraw": {
+          "1": 2,
+          "2": 1,
+          "3": 8,
+          "4": 11,
+          "5": 11
+        },
+        "registered_on_redraw_matched_only": {
+          "1": 2,
+          "2": 1,
+          "3": 8,
+          "4": 11,
+          "5": 11
+        }
+      }
+    },
+    "2021": {
+      "identical_metadata_scene_keys": true,
+      "metadata_counts": [
+        80,
+        80
+      ],
+      "nonempty_count": [
+        24,
+        24
+      ],
+      "nonempty_matched": 24,
+      "QC_valid_months": {
+        "guide_on_original": {
+          "P1": 10,
+          "P2": 10,
+          "P3": 9,
+          "P4": 9,
+          "P5": 9
+        },
+        "guide_on_original_matched_only": {
+          "P1": 10,
+          "P2": 10,
+          "P3": 9,
+          "P4": 9,
+          "P5": 9
+        },
+        "registered_on_original": {
+          "1": 1,
+          "2": 0,
+          "3": 3,
+          "4": 10,
+          "5": 9
+        },
+        "registered_on_original_matched_only": {
+          "1": 1,
+          "2": 0,
+          "3": 3,
+          "4": 10,
+          "5": 9
+        },
+        "guide_on_redraw": {
+          "P1": 10,
+          "P2": 10,
+          "P3": 9,
+          "P4": 9,
+          "P5": 9
+        },
+        "guide_on_redraw_matched_only": {
+          "P1": 10,
+          "P2": 10,
+          "P3": 9,
+          "P4": 9,
+          "P5": 9
+        },
+        "registered_on_redraw": {
+          "1": 1,
+          "2": 0,
+          "3": 4,
+          "4": 10,
+          "5": 9
+        },
+        "registered_on_redraw_matched_only": {
+          "1": 1,
+          "2": 0,
+          "3": 4,
+          "4": 10,
+          "5": 9
+        }
+      }
+    },
+    "2022": {
+      "identical_metadata_scene_keys": true,
+      "metadata_counts": [
+        80,
+        80
+      ],
+      "nonempty_count": [
+        49,
+        49
+      ],
+      "nonempty_matched": 49,
+      "QC_valid_months": {
+        "guide_on_original": {
+          "P1": 11,
+          "P2": 11,
+          "P3": 11,
+          "P4": 11,
+          "P5": 11
+        },
+        "guide_on_original_matched_only": {
+          "P1": 11,
+          "P2": 11,
+          "P3": 11,
+          "P4": 11,
+          "P5": 11
+        },
+        "registered_on_original": {
+          "1": 0,
+          "2": 1,
+          "3": 2,
+          "4": 11,
+          "5": 11
+        },
+        "registered_on_original_matched_only": {
+          "1": 0,
+          "2": 1,
+          "3": 2,
+          "4": 11,
+          "5": 11
+        },
+        "guide_on_redraw": {
+          "P1": 11,
+          "P2": 11,
+          "P3": 11,
+          "P4": 11,
+          "P5": 11
+        },
+        "guide_on_redraw_matched_only": {
+          "P1": 11,
+          "P2": 11,
+          "P3": 11,
+          "P4": 11,
+          "P5": 11
+        },
+        "registered_on_redraw": {
+          "1": 0,
+          "2": 1,
+          "3": 2,
+          "4": 11,
+          "5": 11
+        },
+        "registered_on_redraw_matched_only": {
+          "1": 0,
+          "2": 1,
+          "3": 2,
+          "4": 11,
+          "5": 11
+        }
+      }
+    },
+    "2023": {
+      "identical_metadata_scene_keys": true,
+      "metadata_counts": [
+        69,
+        69
+      ],
+      "nonempty_count": [
+        40,
+        40
+      ],
+      "nonempty_matched": 40,
+      "QC_valid_months": {
+        "guide_on_original": {
+          "P1": 10,
+          "P2": 10,
+          "P3": 9,
+          "P4": 9,
+          "P5": 9
+        },
+        "guide_on_original_matched_only": {
+          "P1": 10,
+          "P2": 10,
+          "P3": 9,
+          "P4": 9,
+          "P5": 9
+        },
+        "registered_on_original": {
+          "1": 0,
+          "2": 1,
+          "3": 3,
+          "4": 11,
+          "5": 9
+        },
+        "registered_on_original_matched_only": {
+          "1": 0,
+          "2": 1,
+          "3": 3,
+          "4": 11,
+          "5": 9
+        },
+        "guide_on_redraw": {
+          "P1": 10,
+          "P2": 10,
+          "P3": 9,
+          "P4": 9,
+          "P5": 9
+        },
+        "guide_on_redraw_matched_only": {
+          "P1": 10,
+          "P2": 10,
+          "P3": 9,
+          "P4": 9,
+          "P5": 9
+        },
+        "registered_on_redraw": {
+          "1": 0,
+          "2": 1,
+          "3": 3,
+          "4": 11,
+          "5": 9
+        },
+        "registered_on_redraw_matched_only": {
+          "1": 0,
+          "2": 1,
+          "3": 3,
+          "4": 11,
+          "5": 9
+        }
+      }
+    },
+    "2024": {
+      "identical_metadata_scene_keys": true,
+      "metadata_counts": [
+        72,
+        72
+      ],
+      "nonempty_count": [
+        32,
+        32
+      ],
+      "nonempty_matched": 32,
+      "QC_valid_months": {
+        "guide_on_original": {
+          "P1": 9,
+          "P2": 9,
+          "P3": 8,
+          "P4": 10,
+          "P5": 10
+        },
+        "guide_on_original_matched_only": {
+          "P1": 9,
+          "P2": 9,
+          "P3": 8,
+          "P4": 10,
+          "P5": 10
+        },
+        "registered_on_original": {
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 9,
+          "5": 10
+        },
+        "registered_on_original_matched_only": {
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 9,
+          "5": 10
+        },
+        "guide_on_redraw": {
+          "P1": 9,
+          "P2": 9,
+          "P3": 8,
+          "P4": 10,
+          "P5": 10
+        },
+        "guide_on_redraw_matched_only": {
+          "P1": 9,
+          "P2": 9,
+          "P3": 8,
+          "P4": 10,
+          "P5": 10
+        },
+        "registered_on_redraw": {
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 9,
+          "5": 10
+        },
+        "registered_on_redraw_matched_only": {
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 9,
+          "5": 10
+        }
+      }
+    },
+    "2025": {
+      "identical_metadata_scene_keys": true,
+      "metadata_counts": [
+        81,
+        81
+      ],
+      "nonempty_count": [
+        47,
+        47
+      ],
+      "nonempty_matched": 47,
+      "QC_valid_months": {
+        "guide_on_original": {
+          "P1": 10,
+          "P2": 11,
+          "P3": 10,
+          "P4": 10,
+          "P5": 10
+        },
+        "guide_on_original_matched_only": {
+          "P1": 10,
+          "P2": 11,
+          "P3": 10,
+          "P4": 10,
+          "P5": 10
+        },
+        "registered_on_original": {
+          "1": 2,
+          "2": 1,
+          "3": 7,
+          "4": 10,
+          "5": 10
+        },
+        "registered_on_original_matched_only": {
+          "1": 2,
+          "2": 1,
+          "3": 7,
+          "4": 10,
+          "5": 10
+        },
+        "guide_on_redraw": {
+          "P1": 10,
+          "P2": 11,
+          "P3": 10,
+          "P4": 10,
+          "P5": 10
+        },
+        "guide_on_redraw_matched_only": {
+          "P1": 10,
+          "P2": 11,
+          "P3": 10,
+          "P4": 10,
+          "P5": 10
+        },
+        "registered_on_redraw": {
+          "1": 2,
+          "2": 1,
+          "3": 7,
+          "4": 10,
+          "5": 10
+        },
+        "registered_on_redraw_matched_only": {
+          "1": 2,
+          "2": 1,
+          "3": 7,
+          "4": 10,
+          "5": 10
+        }
+      }
+    }
+  },
+  "selected_scene_traces": {
+    "2024-06-23-03-36-53_S2_48NUL": {
+      "old_file": "2024-06-23-03-36-53_S2_48NUL_JPS_BATCH_ROI_C8_JPS_083_2024_V1_ms.tif",
+      "redraw_file": "2024-06-23-03-36-53_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_ms.tif",
+      "input_band_bytes_identical": [
+        true,
+        true,
+        true
+      ],
+      "old_threshold": -0.2328871079441028,
+      "redraw_threshold": -0.2600593257425752,
+      "cloud_fraction": 0.0,
+      "redraw_output_reconstructed_exactly": true,
+      "T": {
+        "1": {
+          "buffered": {
+            "initial_contours": {
+              "n": 13,
+              "std_m": 54.524531842398396,
+              "range_m": 116.21387532540302,
+              "median_m": 225.8988486182904,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 13,
+              "std_m": 54.524531842398396,
+              "range_m": 116.21387532540302,
+              "median_m": 225.8988486182904,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 13,
+              "std_m": 54.524531842398396,
+              "range_m": 116.21387532540302,
+              "median_m": 225.8988486182904,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 13,
+              "std_m": 54.524531842398396,
+              "range_m": 116.21387532540302,
+              "median_m": 225.8988486182904,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 6,
+                  "std_m": 3.339152469368628,
+                  "range_m": 8.346921694079072,
+                  "median_m": 118.99835905873476,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 30.955528839912056
+              },
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 2.2506537454516216,
+                  "range_m": 6.106701024370977,
+                  "median_m": 229.3796254559135,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 79.26155553390112
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 20,
+              "std_m": 84.91841098119806,
+              "range_m": 224.30093847503883,
+              "median_m": 118.99835905873476,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 20,
+              "std_m": 84.91841098119806,
+              "range_m": 224.30093847503883,
+              "median_m": 118.99835905873476,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 20,
+              "std_m": 84.91841098119806,
+              "range_m": 224.30093847503883,
+              "median_m": 118.99835905873476,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 20,
+              "std_m": 84.91841098119806,
+              "range_m": 224.30093847503883,
+              "median_m": 118.99835905873476,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 10.068271703483251,
+                  "range_m": 28.404571830311838,
+                  "median_m": 32.01326289511896,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 117.81124264037436
+              },
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 13,
+                  "std_m": 54.524531842398396,
+                  "range_m": 116.21387532540302,
+                  "median_m": 225.8988486182904,
+                  "valid": false
+                },
+                "median_transect_position_distance_from_reference_m": 75.78595603299375
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2024-06-23",
+            "Transect_ID": "1",
+            "Satellite": "S2",
+            "Source_File": "2024-06-23-03-36-53_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_ms.tif",
+            "Cross_Shore_Distance_m": "",
+            "Valid": "False",
+            "Tide_Corrected": "False"
+          }
+        },
+        "2": {
+          "buffered": {
+            "initial_contours": {
+              "n": 12,
+              "std_m": 50.86756693301777,
+              "range_m": 103.29052103283465,
+              "median_m": 161.67665044247957,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 12,
+              "std_m": 50.86756693301777,
+              "range_m": 103.29052103283465,
+              "median_m": 161.67665044247957,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 12,
+              "std_m": 50.86756693301777,
+              "range_m": 103.29052103283465,
+              "median_m": 161.67665044247957,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 12,
+              "std_m": 50.86756693301777,
+              "range_m": 103.29052103283465,
+              "median_m": 161.67665044247957,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 6,
+                  "std_m": 0.6134715145936862,
+                  "range_m": 1.6504592242986007,
+                  "median_m": 110.68845318760131,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 39.2586442124168
+              },
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 6,
+                  "std_m": 0.6586393712838193,
+                  "range_m": 1.7210412945407825,
+                  "median_m": 212.42493091714414,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 62.34092401781202
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 18,
+              "std_m": 83.89617264409809,
+              "range_m": 208.49982546001817,
+              "median_m": 110.68845318760131,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 18,
+              "std_m": 83.89617264409809,
+              "range_m": 208.49982546001817,
+              "median_m": 110.68845318760131,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 18,
+              "std_m": 83.89617264409809,
+              "range_m": 208.49982546001817,
+              "median_m": 110.68845318760131,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 18,
+              "std_m": 83.89617264409809,
+              "range_m": 208.49982546001817,
+              "median_m": 110.68845318760131,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 6,
+                  "std_m": 1.343882890518756,
+                  "range_m": 4.447129194478155,
+                  "median_m": 6.8720016322987565,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 142.93538719199188
+              },
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 12,
+                  "std_m": 50.86756693301777,
+                  "range_m": 103.29052103283465,
+                  "median_m": 161.67665044247957,
+                  "valid": false
+                },
+                "median_transect_position_distance_from_reference_m": 11.66093686163553
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2024-06-23",
+            "Transect_ID": "2",
+            "Satellite": "S2",
+            "Source_File": "2024-06-23-03-36-53_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_ms.tif",
+            "Cross_Shore_Distance_m": "",
+            "Valid": "False",
+            "Tide_Corrected": "False"
+          }
+        },
+        "3": {
+          "buffered": {
+            "initial_contours": {
+              "n": 17,
+              "std_m": 47.07673921443944,
+              "range_m": 202.4631458838522,
+              "median_m": 179.01349270834223,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 16,
+              "std_m": 32.619934076405166,
+              "range_m": 90.21784811894963,
+              "median_m": 179.44687412870377,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 16,
+              "std_m": 32.619934076405166,
+              "range_m": 90.21784811894963,
+              "median_m": 179.44687412870377,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 16,
+              "std_m": 32.619934076405166,
+              "range_m": 90.21784811894963,
+              "median_m": 179.44687412870377,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 16,
+                  "std_m": 32.619934076405166,
+                  "range_m": 90.21784811894963,
+                  "median_m": 179.44687412870377,
+                  "valid": false
+                },
+                "median_transect_position_distance_from_reference_m": 29.367500355664614
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 26,
+              "std_m": 89.88922165037799,
+              "range_m": 250.33964951056123,
+              "median_m": 168.85594483958914,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 26,
+              "std_m": 89.88922165037799,
+              "range_m": 250.33964951056123,
+              "median_m": 168.85594483958914,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 26,
+              "std_m": 89.88922165037799,
+              "range_m": 250.33964951056123,
+              "median_m": 168.85594483958914,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 26,
+              "std_m": 89.88922165037799,
+              "range_m": 250.33964951056123,
+              "median_m": 168.85594483958914,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 2,
+                  "std_m": 2.8490637232538485,
+                  "range_m": 5.698127446507697,
+                  "median_m": 7.255477092933653,
+                  "valid": false
+                },
+                "median_transect_position_distance_from_reference_m": 142.3597563849055
+              },
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 17,
+                  "std_m": 34.53270961318711,
+                  "range_m": 94.62341057259664,
+                  "median_m": 179.88025554906528,
+                  "valid": false
+                },
+                "median_transect_position_distance_from_reference_m": 29.799713600522296
+              },
+              {
+                "component": 9,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 14.592839355412819,
+                  "range_m": 41.654806209076575,
+                  "median_m": 20.6031718851198,
+                  "valid": false
+                },
+                "median_transect_position_distance_from_reference_m": 129.04804017880207
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2024-06-23",
+            "Transect_ID": "3",
+            "Satellite": "S2",
+            "Source_File": "2024-06-23-03-36-53_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_ms.tif",
+            "Cross_Shore_Distance_m": "",
+            "Valid": "False",
+            "Tide_Corrected": "False"
+          }
+        },
+        "4": {
+          "buffered": {
+            "initial_contours": {
+              "n": 7,
+              "std_m": 1.0411379403000633,
+              "range_m": 3.6884383168835484,
+              "median_m": 210.4472614349272,
+              "valid": true
+            },
+            "after_minimum_length": {
+              "n": 7,
+              "std_m": 1.0411379403000633,
+              "range_m": 3.6884383168835484,
+              "median_m": 210.4472614349272,
+              "valid": true
+            },
+            "after_cloud_clearance": {
+              "n": 7,
+              "std_m": 1.0411379403000633,
+              "range_m": 3.6884383168835484,
+              "median_m": 210.4472614349272,
+              "valid": true
+            },
+            "after_nodata_clearance": {
+              "n": 7,
+              "std_m": 1.0411379403000633,
+              "range_m": 3.6884383168835484,
+              "median_m": 210.4472614349272,
+              "valid": true
+            },
+            "components": [
+              {
+                "component": 12,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 1.0411379403000633,
+                  "range_m": 3.6884383168835484,
+                  "median_m": 210.4472614349272,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 60.44146848990938
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 7,
+              "std_m": 1.0411379403000633,
+              "range_m": 3.6884383168835484,
+              "median_m": 210.4472614349272,
+              "valid": true
+            },
+            "after_minimum_length": {
+              "n": 7,
+              "std_m": 1.0411379403000633,
+              "range_m": 3.6884383168835484,
+              "median_m": 210.4472614349272,
+              "valid": true
+            },
+            "after_cloud_clearance": {
+              "n": 7,
+              "std_m": 1.0411379403000633,
+              "range_m": 3.6884383168835484,
+              "median_m": 210.4472614349272,
+              "valid": true
+            },
+            "after_nodata_clearance": {
+              "n": 7,
+              "std_m": 1.0411379403000633,
+              "range_m": 3.6884383168835484,
+              "median_m": 210.4472614349272,
+              "valid": true
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 1.0411379403000633,
+                  "range_m": 3.6884383168835484,
+                  "median_m": 210.4472614349272,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 60.44146848990938
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2024-06-23",
+            "Transect_ID": "4",
+            "Satellite": "S2",
+            "Source_File": "2024-06-23-03-36-53_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_ms.tif",
+            "Cross_Shore_Distance_m": "210.447261",
+            "Valid": "True",
+            "Tide_Corrected": "False"
+          }
+        },
+        "5": {
+          "buffered": {
+            "initial_contours": {
+              "n": 6,
+              "std_m": 0.6017561691000918,
+              "range_m": 1.9034695318590593,
+              "median_m": 219.61592839726438,
+              "valid": true
+            },
+            "after_minimum_length": {
+              "n": 6,
+              "std_m": 0.6017561691000918,
+              "range_m": 1.9034695318590593,
+              "median_m": 219.61592839726438,
+              "valid": true
+            },
+            "after_cloud_clearance": {
+              "n": 6,
+              "std_m": 0.6017561691000918,
+              "range_m": 1.9034695318590593,
+              "median_m": 219.61592839726438,
+              "valid": true
+            },
+            "after_nodata_clearance": {
+              "n": 6,
+              "std_m": 0.6017561691000918,
+              "range_m": 1.9034695318590593,
+              "median_m": 219.61592839726438,
+              "valid": true
+            },
+            "components": [
+              {
+                "component": 12,
+                "geometry": {
+                  "n": 6,
+                  "std_m": 0.6017561691000918,
+                  "range_m": 1.9034695318590593,
+                  "median_m": 219.61592839726438,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 69.58882012728878
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 6,
+              "std_m": 0.6017561691000918,
+              "range_m": 1.9034695318590593,
+              "median_m": 219.61592839726438,
+              "valid": true
+            },
+            "after_minimum_length": {
+              "n": 6,
+              "std_m": 0.6017561691000918,
+              "range_m": 1.9034695318590593,
+              "median_m": 219.61592839726438,
+              "valid": true
+            },
+            "after_cloud_clearance": {
+              "n": 6,
+              "std_m": 0.6017561691000918,
+              "range_m": 1.9034695318590593,
+              "median_m": 219.61592839726438,
+              "valid": true
+            },
+            "after_nodata_clearance": {
+              "n": 6,
+              "std_m": 0.6017561691000918,
+              "range_m": 1.9034695318590593,
+              "median_m": 219.61592839726438,
+              "valid": true
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 6,
+                  "std_m": 0.6017561691000918,
+                  "range_m": 1.9034695318590593,
+                  "median_m": 219.61592839726438,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 69.58882012728878
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2024-06-23",
+            "Transect_ID": "5",
+            "Satellite": "S2",
+            "Source_File": "2024-06-23-03-36-53_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_ms.tif",
+            "Cross_Shore_Distance_m": "219.615928",
+            "Valid": "True",
+            "Tide_Corrected": "False"
+          }
+        }
+      }
+    },
+    "2024-06-18-03-36-51_S2_48NUL": {
+      "old_file": "2024-06-18-03-36-51_S2_48NUL_JPS_BATCH_ROI_C8_JPS_083_2024_V1_ms.tif",
+      "redraw_file": "2024-06-18-03-36-51_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_ms.tif",
+      "input_band_bytes_identical": [
+        true,
+        true,
+        true
+      ],
+      "old_threshold": -0.21451780925385294,
+      "redraw_threshold": -0.21059863983104274,
+      "cloud_fraction": 0.0,
+      "redraw_output_reconstructed_exactly": true,
+      "T": {
+        "1": {
+          "buffered": {
+            "initial_contours": {
+              "n": 13,
+              "std_m": 54.64799079024404,
+              "range_m": 117.77024128193963,
+              "median_m": 226.69945107781405,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 13,
+              "std_m": 54.64799079024404,
+              "range_m": 117.77024128193963,
+              "median_m": 226.69945107781405,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 13,
+              "std_m": 54.64799079024404,
+              "range_m": 117.77024128193963,
+              "median_m": 226.69945107781405,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 13,
+              "std_m": 54.64799079024404,
+              "range_m": 117.77024128193963,
+              "median_m": 226.69945107781405,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 6,
+                  "std_m": 3.8805724461761004,
+                  "range_m": 9.499801417316462,
+                  "median_m": 119.38619957966108,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 30.56826519625828
+              },
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 2.4132386106368875,
+                  "range_m": 6.69561369808099,
+                  "median_m": 229.4376363741876,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 79.31948016624135
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 19,
+              "std_m": 82.02010925467394,
+              "range_m": 207.28296622366614,
+              "median_m": 121.36957555980824,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 19,
+              "std_m": 82.02010925467394,
+              "range_m": 207.28296622366614,
+              "median_m": 121.36957555980824,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 19,
+              "std_m": 82.02010925467394,
+              "range_m": 207.28296622366614,
+              "median_m": 121.36957555980824,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 19,
+              "std_m": 82.02010925467394,
+              "range_m": 207.28296622366614,
+              "median_m": 121.36957555980824,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 12,
+                  "std_m": 44.29872229407507,
+                  "range_m": 99.01252635904297,
+                  "median_m": 76.61989701895621,
+                  "valid": false
+                },
+                "median_transect_position_distance_from_reference_m": 73.27095679904691
+              },
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 2.4132386106368875,
+                  "range_m": 6.69561369808099,
+                  "median_m": 229.4376363741876,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 79.31948016624135
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2024-06-18",
+            "Transect_ID": "1",
+            "Satellite": "S2",
+            "Source_File": "2024-06-18-03-36-51_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_ms.tif",
+            "Cross_Shore_Distance_m": "",
+            "Valid": "False",
+            "Tide_Corrected": "False"
+          }
+        },
+        "2": {
+          "buffered": {
+            "initial_contours": {
+              "n": 12,
+              "std_m": 51.240124084188764,
+              "range_m": 105.42052684708604,
+              "median_m": 161.0700094609173,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 12,
+              "std_m": 51.240124084188764,
+              "range_m": 105.42052684708604,
+              "median_m": 161.0700094609173,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 12,
+              "std_m": 51.240124084188764,
+              "range_m": 105.42052684708604,
+              "median_m": 161.0700094609173,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 12,
+              "std_m": 51.240124084188764,
+              "range_m": 105.42052684708604,
+              "median_m": 161.0700094609173,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 6,
+                  "std_m": 1.040751681081789,
+                  "range_m": 2.7524056003726685,
+                  "median_m": 110.13797776320867,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 39.80837884726882
+              },
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 6,
+                  "std_m": 1.4278055076876832,
+                  "range_m": 3.9429404078415473,
+                  "median_m": 212.9446202255433,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 62.85991396638775
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 19,
+              "std_m": 83.24291103254251,
+              "range_m": 206.1377812221388,
+              "median_m": 110.13124933279659,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 19,
+              "std_m": 83.24291103254251,
+              "range_m": 206.1377812221388,
+              "median_m": 110.13124933279659,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 19,
+              "std_m": 83.24291103254251,
+              "range_m": 206.1377812221388,
+              "median_m": 110.13124933279659,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 19,
+              "std_m": 83.24291103254251,
+              "range_m": 206.1377812221388,
+              "median_m": 110.13124933279659,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 13,
+                  "std_m": 49.51161690773837,
+                  "range_m": 103.46965997542546,
+                  "median_m": 13.927369633275987,
+                  "valid": false
+                },
+                "median_transect_position_distance_from_reference_m": 135.88951378839815
+              },
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 6,
+                  "std_m": 1.4278055076876832,
+                  "range_m": 3.9429404078415473,
+                  "median_m": 212.9446202255433,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 62.85991396638775
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2024-06-18",
+            "Transect_ID": "2",
+            "Satellite": "S2",
+            "Source_File": "2024-06-18-03-36-51_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_ms.tif",
+            "Cross_Shore_Distance_m": "",
+            "Valid": "False",
+            "Tide_Corrected": "False"
+          }
+        },
+        "3": {
+          "buffered": {
+            "initial_contours": {
+              "n": 26,
+              "std_m": 66.47875279444197,
+              "range_m": 199.3829223546158,
+              "median_m": 107.25754714017992,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 16,
+              "std_m": 56.05128875969218,
+              "range_m": 161.0195992202143,
+              "median_m": 145.11393304090313,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 16,
+              "std_m": 56.05128875969218,
+              "range_m": 161.0195992202143,
+              "median_m": 145.11393304090313,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 16,
+              "std_m": 56.05128875969218,
+              "range_m": 161.0195992202143,
+              "median_m": 145.11393304090313,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 9,
+                "geometry": {
+                  "n": 16,
+                  "std_m": 56.05128875969218,
+                  "range_m": 161.0195992202143,
+                  "median_m": 145.11393304090313,
+                  "valid": false
+                },
+                "median_transect_position_distance_from_reference_m": 4.872896611452838
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 37,
+              "std_m": 78.02012124354606,
+              "range_m": 248.80990075385515,
+              "median_m": 68.88169463181184,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 28,
+              "std_m": 84.58088125804488,
+              "range_m": 248.80990075385515,
+              "median_m": 114.26590246709452,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 28,
+              "std_m": 84.58088125804488,
+              "range_m": 248.80990075385515,
+              "median_m": 114.26590246709452,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 28,
+              "std_m": 84.58088125804488,
+              "range_m": 248.80990075385515,
+              "median_m": 114.26590246709452,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 28,
+                  "std_m": 84.58088125804488,
+                  "range_m": 248.80990075385515,
+                  "median_m": 114.26590246709452,
+                  "valid": false
+                },
+                "median_transect_position_distance_from_reference_m": 35.63777660832752
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2024-06-18",
+            "Transect_ID": "3",
+            "Satellite": "S2",
+            "Source_File": "2024-06-18-03-36-51_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_ms.tif",
+            "Cross_Shore_Distance_m": "",
+            "Valid": "False",
+            "Tide_Corrected": "False"
+          }
+        },
+        "4": {
+          "buffered": {
+            "initial_contours": {
+              "n": 7,
+              "std_m": 0.8542100028548844,
+              "range_m": 3.0458784626749775,
+              "median_m": 210.09050251468494,
+              "valid": true
+            },
+            "after_minimum_length": {
+              "n": 7,
+              "std_m": 0.8542100028548844,
+              "range_m": 3.0458784626749775,
+              "median_m": 210.09050251468494,
+              "valid": true
+            },
+            "after_cloud_clearance": {
+              "n": 7,
+              "std_m": 0.8542100028548844,
+              "range_m": 3.0458784626749775,
+              "median_m": 210.09050251468494,
+              "valid": true
+            },
+            "after_nodata_clearance": {
+              "n": 7,
+              "std_m": 0.8542100028548844,
+              "range_m": 3.0458784626749775,
+              "median_m": 210.09050251468494,
+              "valid": true
+            },
+            "components": [
+              {
+                "component": 15,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 0.8542100028548844,
+                  "range_m": 3.0458784626749775,
+                  "median_m": 210.09050251468494,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 60.084743759601636
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 7,
+              "std_m": 0.8542100028548844,
+              "range_m": 3.0458784626749775,
+              "median_m": 210.09050251468494,
+              "valid": true
+            },
+            "after_minimum_length": {
+              "n": 7,
+              "std_m": 0.8542100028548844,
+              "range_m": 3.0458784626749775,
+              "median_m": 210.09050251468494,
+              "valid": true
+            },
+            "after_cloud_clearance": {
+              "n": 7,
+              "std_m": 0.8542100028548844,
+              "range_m": 3.0458784626749775,
+              "median_m": 210.09050251468494,
+              "valid": true
+            },
+            "after_nodata_clearance": {
+              "n": 7,
+              "std_m": 0.8542100028548844,
+              "range_m": 3.0458784626749775,
+              "median_m": 210.09050251468494,
+              "valid": true
+            },
+            "components": [
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 0.8542100028548844,
+                  "range_m": 3.0458784626749775,
+                  "median_m": 210.09050251468494,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 60.084743759601636
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2024-06-18",
+            "Transect_ID": "4",
+            "Satellite": "S2",
+            "Source_File": "2024-06-18-03-36-51_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_ms.tif",
+            "Cross_Shore_Distance_m": "210.090503",
+            "Valid": "True",
+            "Tide_Corrected": "False"
+          }
+        },
+        "5": {
+          "buffered": {
+            "initial_contours": {
+              "n": 7,
+              "std_m": 0.5987715330317774,
+              "range_m": 1.6724380773621306,
+              "median_m": 222.49200280097983,
+              "valid": true
+            },
+            "after_minimum_length": {
+              "n": 7,
+              "std_m": 0.5987715330317774,
+              "range_m": 1.6724380773621306,
+              "median_m": 222.49200280097983,
+              "valid": true
+            },
+            "after_cloud_clearance": {
+              "n": 7,
+              "std_m": 0.5987715330317774,
+              "range_m": 1.6724380773621306,
+              "median_m": 222.49200280097983,
+              "valid": true
+            },
+            "after_nodata_clearance": {
+              "n": 7,
+              "std_m": 0.5987715330317774,
+              "range_m": 1.6724380773621306,
+              "median_m": 222.49200280097983,
+              "valid": true
+            },
+            "components": [
+              {
+                "component": 15,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 0.5987715330317774,
+                  "range_m": 1.6724380773621306,
+                  "median_m": 222.49200280097983,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 72.46377459474661
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 7,
+              "std_m": 0.5987715330317774,
+              "range_m": 1.6724380773621306,
+              "median_m": 222.49200280097983,
+              "valid": true
+            },
+            "after_minimum_length": {
+              "n": 7,
+              "std_m": 0.5987715330317774,
+              "range_m": 1.6724380773621306,
+              "median_m": 222.49200280097983,
+              "valid": true
+            },
+            "after_cloud_clearance": {
+              "n": 7,
+              "std_m": 0.5987715330317774,
+              "range_m": 1.6724380773621306,
+              "median_m": 222.49200280097983,
+              "valid": true
+            },
+            "after_nodata_clearance": {
+              "n": 7,
+              "std_m": 0.5987715330317774,
+              "range_m": 1.6724380773621306,
+              "median_m": 222.49200280097983,
+              "valid": true
+            },
+            "components": [
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 0.5987715330317774,
+                  "range_m": 1.6724380773621306,
+                  "median_m": 222.49200280097983,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 72.46377459474661
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2024-06-18",
+            "Transect_ID": "5",
+            "Satellite": "S2",
+            "Source_File": "2024-06-18-03-36-51_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_ms.tif",
+            "Cross_Shore_Distance_m": "222.492003",
+            "Valid": "True",
+            "Tide_Corrected": "False"
+          }
+        }
+      }
+    },
+    "2024-08-19-03-21-45_L8_126057": {
+      "old_file": "2024-08-19-03-21-45_L8_126057_JPS_BATCH_ROI_C8_JPS_083_2024_V1_ms.tif",
+      "redraw_file": "2024-08-19-03-21-45_L8_126057_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_ms.tif",
+      "input_band_bytes_identical": [
+        true,
+        true,
+        true
+      ],
+      "old_threshold": -0.14428183909878506,
+      "redraw_threshold": -0.14343951771779095,
+      "cloud_fraction": 0.11124524096944935,
+      "redraw_output_reconstructed_exactly": true,
+      "T": {
+        "1": {
+          "buffered": {
+            "initial_contours": {
+              "n": 2,
+              "std_m": 5.177547217968016,
+              "range_m": 10.355094435936032,
+              "median_m": 50.568084754357955,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 0,
+              "std_m": null,
+              "range_m": null,
+              "median_m": null,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 0,
+              "std_m": null,
+              "range_m": null,
+              "median_m": null,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 0,
+              "std_m": null,
+              "range_m": null,
+              "median_m": null,
+              "valid": false
+            },
+            "components": []
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 5,
+              "std_m": 392.898071479823,
+              "range_m": 809.4009548996429,
+              "median_m": 850.6270788472891,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 2,
+              "std_m": 5.177547217968016,
+              "range_m": 10.355094435936032,
+              "median_m": 50.568084754357955,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 0,
+              "std_m": null,
+              "range_m": null,
+              "median_m": null,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 0,
+              "std_m": null,
+              "range_m": null,
+              "median_m": null,
+              "valid": false
+            },
+            "components": []
+          },
+          "csv": {
+            "Date": "2024-08-19",
+            "Transect_ID": "1",
+            "Satellite": "L8",
+            "Source_File": "2024-08-19-03-21-45_L8_126057_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_ms.tif",
+            "Cross_Shore_Distance_m": "",
+            "Valid": "False",
+            "Tide_Corrected": "False"
+          }
+        },
+        "2": {
+          "buffered": {
+            "initial_contours": {
+              "n": 8,
+              "std_m": 51.65883590455328,
+              "range_m": 107.58724582628778,
+              "median_m": 166.63253961587034,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 8,
+              "std_m": 51.65883590455328,
+              "range_m": 107.58724582628778,
+              "median_m": 166.63253961587034,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 8,
+              "std_m": 51.65883590455328,
+              "range_m": 107.58724582628778,
+              "median_m": 166.63253961587034,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 8,
+              "std_m": 51.65883590455328,
+              "range_m": 107.58724582628778,
+              "median_m": 166.63253961587034,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 2,
+                "geometry": {
+                  "n": 4,
+                  "std_m": 0.8270622725946903,
+                  "range_m": 2.1144286274554247,
+                  "median_m": 116.72588537075681,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 33.229336763214626
+              },
+              {
+                "component": 3,
+                "geometry": {
+                  "n": 4,
+                  "std_m": 3.1171460757514753,
+                  "range_m": 7.949177824332622,
+                  "median_m": 220.60435514653838,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 70.50934097726449
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 8,
+              "std_m": 51.65883590455328,
+              "range_m": 107.58724582628778,
+              "median_m": 166.63253961587034,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 8,
+              "std_m": 51.65883590455328,
+              "range_m": 107.58724582628778,
+              "median_m": 166.63253961587034,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 8,
+              "std_m": 51.65883590455328,
+              "range_m": 107.58724582628778,
+              "median_m": 166.63253961587034,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 8,
+              "std_m": 51.65883590455328,
+              "range_m": 107.58724582628778,
+              "median_m": 166.63253961587034,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 6,
+                "geometry": {
+                  "n": 8,
+                  "std_m": 51.65883590455328,
+                  "range_m": 107.58724582628778,
+                  "median_m": 166.63253961587034,
+                  "valid": false
+                },
+                "median_transect_position_distance_from_reference_m": 16.61015676239649
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2024-08-19",
+            "Transect_ID": "2",
+            "Satellite": "L8",
+            "Source_File": "2024-08-19-03-21-45_L8_126057_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_ms.tif",
+            "Cross_Shore_Distance_m": "",
+            "Valid": "False",
+            "Tide_Corrected": "False"
+          }
+        },
+        "3": {
+          "buffered": {
+            "initial_contours": {
+              "n": 9,
+              "std_m": 17.886689469029847,
+              "range_m": 50.216030480951645,
+              "median_m": 216.0329248167885,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 9,
+              "std_m": 17.886689469029847,
+              "range_m": 50.216030480951645,
+              "median_m": 216.0329248167885,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 9,
+              "std_m": 17.886689469029847,
+              "range_m": 50.216030480951645,
+              "median_m": 216.0329248167885,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 9,
+              "std_m": 17.886689469029847,
+              "range_m": 50.216030480951645,
+              "median_m": 216.0329248167885,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 2,
+                "geometry": {
+                  "n": 9,
+                  "std_m": 17.886689469029847,
+                  "range_m": 50.216030480951645,
+                  "median_m": 216.0329248167885,
+                  "valid": false
+                },
+                "median_transect_position_distance_from_reference_m": 65.85493368745468
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 13,
+              "std_m": 91.85343566041614,
+              "range_m": 245.46170454257737,
+              "median_m": 197.55878411166503,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 13,
+              "std_m": 91.85343566041614,
+              "range_m": 245.46170454257737,
+              "median_m": 197.55878411166503,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 13,
+              "std_m": 91.85343566041614,
+              "range_m": 245.46170454257737,
+              "median_m": 197.55878411166503,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 13,
+              "std_m": 91.85343566041614,
+              "range_m": 245.46170454257737,
+              "median_m": 197.55878411166503,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 6,
+                "geometry": {
+                  "n": 9,
+                  "std_m": 17.886689469029847,
+                  "range_m": 50.216030480951645,
+                  "median_m": 216.0329248167885,
+                  "valid": false
+                },
+                "median_transect_position_distance_from_reference_m": 65.85493368745468
+              },
+              {
+                "component": 24,
+                "geometry": {
+                  "n": 4,
+                  "std_m": 11.917793683498369,
+                  "range_m": 33.45430297144148,
+                  "median_m": 20.954650218959657,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 128.69750925154946
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2024-08-19",
+            "Transect_ID": "3",
+            "Satellite": "L8",
+            "Source_File": "2024-08-19-03-21-45_L8_126057_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_ms.tif",
+            "Cross_Shore_Distance_m": "",
+            "Valid": "False",
+            "Tide_Corrected": "False"
+          }
+        },
+        "4": {
+          "buffered": {
+            "initial_contours": {
+              "n": 5,
+              "std_m": 2.2881942404253,
+              "range_m": 4.783595790861455,
+              "median_m": 208.1998859948237,
+              "valid": true
+            },
+            "after_minimum_length": {
+              "n": 5,
+              "std_m": 2.2881942404253,
+              "range_m": 4.783595790861455,
+              "median_m": 208.1998859948237,
+              "valid": true
+            },
+            "after_cloud_clearance": {
+              "n": 5,
+              "std_m": 2.2881942404253,
+              "range_m": 4.783595790861455,
+              "median_m": 208.1998859948237,
+              "valid": true
+            },
+            "after_nodata_clearance": {
+              "n": 5,
+              "std_m": 2.2881942404253,
+              "range_m": 4.783595790861455,
+              "median_m": 208.1998859948237,
+              "valid": true
+            },
+            "components": [
+              {
+                "component": 13,
+                "geometry": {
+                  "n": 5,
+                  "std_m": 2.2881942404253,
+                  "range_m": 4.783595790861455,
+                  "median_m": 208.1998859948237,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 58.19430842637223
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 5,
+              "std_m": 2.2881942404253,
+              "range_m": 4.783595790861455,
+              "median_m": 208.1998859948237,
+              "valid": true
+            },
+            "after_minimum_length": {
+              "n": 5,
+              "std_m": 2.2881942404253,
+              "range_m": 4.783595790861455,
+              "median_m": 208.1998859948237,
+              "valid": true
+            },
+            "after_cloud_clearance": {
+              "n": 5,
+              "std_m": 2.2881942404253,
+              "range_m": 4.783595790861455,
+              "median_m": 208.1998859948237,
+              "valid": true
+            },
+            "after_nodata_clearance": {
+              "n": 5,
+              "std_m": 2.2881942404253,
+              "range_m": 4.783595790861455,
+              "median_m": 208.1998859948237,
+              "valid": true
+            },
+            "components": [
+              {
+                "component": 22,
+                "geometry": {
+                  "n": 5,
+                  "std_m": 2.2881942404253,
+                  "range_m": 4.783595790861455,
+                  "median_m": 208.1998859948237,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 58.19430842637223
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2024-08-19",
+            "Transect_ID": "4",
+            "Satellite": "L8",
+            "Source_File": "2024-08-19-03-21-45_L8_126057_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_ms.tif",
+            "Cross_Shore_Distance_m": "208.199886",
+            "Valid": "True",
+            "Tide_Corrected": "False"
+          }
+        },
+        "5": {
+          "buffered": {
+            "initial_contours": {
+              "n": 0,
+              "std_m": null,
+              "range_m": null,
+              "median_m": null,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 0,
+              "std_m": null,
+              "range_m": null,
+              "median_m": null,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 0,
+              "std_m": null,
+              "range_m": null,
+              "median_m": null,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 0,
+              "std_m": null,
+              "range_m": null,
+              "median_m": null,
+              "valid": false
+            },
+            "components": []
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 0,
+              "std_m": null,
+              "range_m": null,
+              "median_m": null,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 0,
+              "std_m": null,
+              "range_m": null,
+              "median_m": null,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 0,
+              "std_m": null,
+              "range_m": null,
+              "median_m": null,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 0,
+              "std_m": null,
+              "range_m": null,
+              "median_m": null,
+              "valid": false
+            },
+            "components": []
+          },
+          "csv": {
+            "Date": "2024-08-19",
+            "Transect_ID": "5",
+            "Satellite": "L8",
+            "Source_File": "2024-08-19-03-21-45_L8_126057_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_ms.tif",
+            "Cross_Shore_Distance_m": "",
+            "Valid": "False",
+            "Tide_Corrected": "False"
+          }
+        }
+      }
+    },
+    "2023-03-11-03-36-44_S2_48NUL": {
+      "old_file": "2023-03-11-03-36-44_S2_48NUL_ROI_C8_JPS_083_FAST_V1_2023_ms.tif",
+      "redraw_file": "2023-03-11-03-36-44_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023_ms.tif",
+      "input_band_bytes_identical": [
+        true,
+        true,
+        true
+      ],
+      "old_threshold": -0.15420940897018767,
+      "redraw_threshold": -0.14470606628724877,
+      "cloud_fraction": 0.012862137862137862,
+      "redraw_output_reconstructed_exactly": true,
+      "T": {
+        "1": {
+          "buffered": {
+            "initial_contours": {
+              "n": 13,
+              "std_m": 41.6772361834589,
+              "range_m": 91.37813398784914,
+              "median_m": 201.81831826988508,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 13,
+              "std_m": 41.6772361834589,
+              "range_m": 91.37813398784914,
+              "median_m": 201.81831826988508,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 13,
+              "std_m": 41.6772361834589,
+              "range_m": 91.37813398784914,
+              "median_m": 201.81831826988508,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 13,
+              "std_m": 41.6772361834589,
+              "range_m": 91.37813398784914,
+              "median_m": 201.81831826988508,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 6,
+                  "std_m": 2.9841380204964074,
+                  "range_m": 8.115218432338693,
+                  "median_m": 121.69198625177074,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 28.26590817061623
+              },
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 3.3735757021268324,
+                  "range_m": 9.158808999950224,
+                  "median_m": 207.51280201775765,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 57.42725699268951
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 19,
+              "std_m": 78.76476156723817,
+              "range_m": 202.64224854539498,
+              "median_m": 122.83982710668379,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 16,
+              "std_m": 72.09849708198159,
+              "range_m": 202.64224854539498,
+              "median_m": 126.72804102530685,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 16,
+              "std_m": 72.09849708198159,
+              "range_m": 202.64224854539498,
+              "median_m": 126.72804102530685,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 16,
+              "std_m": 72.09849708198159,
+              "range_m": 202.64224854539498,
+              "median_m": 126.72804102530685,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 9,
+                  "std_m": 53.222224288553576,
+                  "range_m": 119.37933298988455,
+                  "median_m": 120.49941622872562,
+                  "valid": false
+                },
+                "median_transect_position_distance_from_reference_m": 29.456704354971688
+              },
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 3.3735757021268324,
+                  "range_m": 9.158808999950224,
+                  "median_m": 207.51280201775765,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 57.42725699268951
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2023-03-11",
+            "Transect_ID": "1",
+            "Satellite": "S2",
+            "Source_File": "2023-03-11-03-36-44_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023_ms.tif",
+            "Cross_Shore_Distance_m": "",
+            "Valid": "False",
+            "Tide_Corrected": "False"
+          }
+        },
+        "2": {
+          "buffered": {
+            "initial_contours": {
+              "n": 13,
+              "std_m": 40.670806965193215,
+              "range_m": 84.71799856583456,
+              "median_m": 114.52741722800647,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 13,
+              "std_m": 40.670806965193215,
+              "range_m": 84.71799856583456,
+              "median_m": 114.52741722800647,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 13,
+              "std_m": 40.670806965193215,
+              "range_m": 84.71799856583456,
+              "median_m": 114.52741722800647,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 13,
+              "std_m": 40.670806965193215,
+              "range_m": 84.71799856583456,
+              "median_m": 114.52741722800647,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 0.5080380409492883,
+                  "range_m": 1.666819453604944,
+                  "median_m": 113.49639764286935,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 36.454478483070126
+              },
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 6,
+                  "std_m": 1.555767263769562,
+                  "range_m": 4.677879375340439,
+                  "median_m": 194.63919658963647,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 44.579124428773895
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 17,
+              "std_m": 73.11856418571506,
+              "range_m": 197.46028990139044,
+              "median_m": 113.56200029199115,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 17,
+              "std_m": 73.11856418571506,
+              "range_m": 197.46028990139044,
+              "median_m": 113.56200029199115,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 17,
+              "std_m": 73.11856418571506,
+              "range_m": 197.46028990139044,
+              "median_m": 113.56200029199115,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 17,
+              "std_m": 73.11856418571506,
+              "range_m": 197.46028990139044,
+              "median_m": 113.56200029199115,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 11,
+                  "std_m": 54.345477641389365,
+                  "range_m": 114.4091107891608,
+                  "median_m": 113.04811936126194,
+                  "valid": false
+                },
+                "median_transect_position_distance_from_reference_m": 36.90215350463392
+              },
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 6,
+                  "std_m": 1.555767263769562,
+                  "range_m": 4.677879375340439,
+                  "median_m": 194.63919658963647,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 44.579124428773895
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2023-03-11",
+            "Transect_ID": "2",
+            "Satellite": "S2",
+            "Source_File": "2023-03-11-03-36-44_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023_ms.tif",
+            "Cross_Shore_Distance_m": "",
+            "Valid": "False",
+            "Tide_Corrected": "False"
+          }
+        },
+        "3": {
+          "buffered": {
+            "initial_contours": {
+              "n": 24,
+              "std_m": 63.2802004842741,
+              "range_m": 169.05964559505645,
+              "median_m": 101.68234770965549,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 23,
+              "std_m": 62.56887779176757,
+              "range_m": 167.14122184001664,
+              "median_m": 103.62203157663109,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 23,
+              "std_m": 62.56887779176757,
+              "range_m": 167.14122184001664,
+              "median_m": 103.62203157663109,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 23,
+              "std_m": 62.56887779176757,
+              "range_m": 167.14122184001664,
+              "median_m": 103.62203157663109,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 8,
+                  "std_m": 7.901998006913937,
+                  "range_m": 23.561539206960845,
+                  "median_m": 101.68234770965549,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 48.18741251198715
+              },
+              {
+                "component": 2,
+                "geometry": {
+                  "n": 8,
+                  "std_m": 6.135030753409085,
+                  "range_m": 18.345623198286688,
+                  "median_m": 210.81814817035735,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 60.654213422543116
+              },
+              {
+                "component": 7,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 9.00296674629086,
+                  "range_m": 24.034996240209104,
+                  "median_m": 60.29484308429878,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 89.46335750698954
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 24,
+              "std_m": 63.2802004842741,
+              "range_m": 169.05964559505645,
+              "median_m": 101.68234770965549,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 24,
+              "std_m": 63.2802004842741,
+              "range_m": 169.05964559505645,
+              "median_m": 101.68234770965549,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 24,
+              "std_m": 63.2802004842741,
+              "range_m": 169.05964559505645,
+              "median_m": 101.68234770965549,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 24,
+              "std_m": 63.2802004842741,
+              "range_m": 169.05964559505645,
+              "median_m": 101.68234770965549,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 16,
+                  "std_m": 23.29453915047675,
+                  "range_m": 70.97067846013555,
+                  "median_m": 84.96429429526054,
+                  "valid": false
+                },
+                "median_transect_position_distance_from_reference_m": 64.860402570244
+              },
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 8,
+                  "std_m": 6.135030753409085,
+                  "range_m": 18.345623198286688,
+                  "median_m": 210.81814817035735,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 60.654213422543116
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2023-03-11",
+            "Transect_ID": "3",
+            "Satellite": "S2",
+            "Source_File": "2023-03-11-03-36-44_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023_ms.tif",
+            "Cross_Shore_Distance_m": "",
+            "Valid": "False",
+            "Tide_Corrected": "False"
+          }
+        },
+        "4": {
+          "buffered": {
+            "initial_contours": {
+              "n": 7,
+              "std_m": 2.6685780210630385,
+              "range_m": 7.5496669589919065,
+              "median_m": 176.66769067916937,
+              "valid": true
+            },
+            "after_minimum_length": {
+              "n": 7,
+              "std_m": 2.6685780210630385,
+              "range_m": 7.5496669589919065,
+              "median_m": 176.66769067916937,
+              "valid": true
+            },
+            "after_cloud_clearance": {
+              "n": 7,
+              "std_m": 2.6685780210630385,
+              "range_m": 7.5496669589919065,
+              "median_m": 176.66769067916937,
+              "valid": true
+            },
+            "after_nodata_clearance": {
+              "n": 7,
+              "std_m": 2.6685780210630385,
+              "range_m": 7.5496669589919065,
+              "median_m": 176.66769067916937,
+              "valid": true
+            },
+            "components": [
+              {
+                "component": 13,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 2.6685780210630385,
+                  "range_m": 7.5496669589919065,
+                  "median_m": 176.66769067916937,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 26.66513498906327
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 7,
+              "std_m": 2.6685780210630385,
+              "range_m": 7.5496669589919065,
+              "median_m": 176.66769067916937,
+              "valid": true
+            },
+            "after_minimum_length": {
+              "n": 7,
+              "std_m": 2.6685780210630385,
+              "range_m": 7.5496669589919065,
+              "median_m": 176.66769067916937,
+              "valid": true
+            },
+            "after_cloud_clearance": {
+              "n": 7,
+              "std_m": 2.6685780210630385,
+              "range_m": 7.5496669589919065,
+              "median_m": 176.66769067916937,
+              "valid": true
+            },
+            "after_nodata_clearance": {
+              "n": 7,
+              "std_m": 2.6685780210630385,
+              "range_m": 7.5496669589919065,
+              "median_m": 176.66769067916937,
+              "valid": true
+            },
+            "components": [
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 2.6685780210630385,
+                  "range_m": 7.5496669589919065,
+                  "median_m": 176.66769067916937,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 26.66513498906327
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2023-03-11",
+            "Transect_ID": "4",
+            "Satellite": "S2",
+            "Source_File": "2023-03-11-03-36-44_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023_ms.tif",
+            "Cross_Shore_Distance_m": "176.667691",
+            "Valid": "True",
+            "Tide_Corrected": "False"
+          }
+        },
+        "5": {
+          "buffered": {
+            "initial_contours": {
+              "n": 7,
+              "std_m": 4.42741176977403,
+              "range_m": 12.363702195295048,
+              "median_m": 190.91541484099272,
+              "valid": true
+            },
+            "after_minimum_length": {
+              "n": 7,
+              "std_m": 4.42741176977403,
+              "range_m": 12.363702195295048,
+              "median_m": 190.91541484099272,
+              "valid": true
+            },
+            "after_cloud_clearance": {
+              "n": 7,
+              "std_m": 4.42741176977403,
+              "range_m": 12.363702195295048,
+              "median_m": 190.91541484099272,
+              "valid": true
+            },
+            "after_nodata_clearance": {
+              "n": 7,
+              "std_m": 4.42741176977403,
+              "range_m": 12.363702195295048,
+              "median_m": 190.91541484099272,
+              "valid": true
+            },
+            "components": [
+              {
+                "component": 13,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 4.42741176977403,
+                  "range_m": 12.363702195295048,
+                  "median_m": 190.91541484099272,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 40.89948247983262
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 7,
+              "std_m": 4.42741176977403,
+              "range_m": 12.363702195295048,
+              "median_m": 190.91541484099272,
+              "valid": true
+            },
+            "after_minimum_length": {
+              "n": 7,
+              "std_m": 4.42741176977403,
+              "range_m": 12.363702195295048,
+              "median_m": 190.91541484099272,
+              "valid": true
+            },
+            "after_cloud_clearance": {
+              "n": 7,
+              "std_m": 4.42741176977403,
+              "range_m": 12.363702195295048,
+              "median_m": 190.91541484099272,
+              "valid": true
+            },
+            "after_nodata_clearance": {
+              "n": 7,
+              "std_m": 4.42741176977403,
+              "range_m": 12.363702195295048,
+              "median_m": 190.91541484099272,
+              "valid": true
+            },
+            "components": [
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 4.42741176977403,
+                  "range_m": 12.363702195295048,
+                  "median_m": 190.91541484099272,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 40.89948247983262
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2023-03-11",
+            "Transect_ID": "5",
+            "Satellite": "S2",
+            "Source_File": "2023-03-11-03-36-44_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023_ms.tif",
+            "Cross_Shore_Distance_m": "190.915415",
+            "Valid": "True",
+            "Tide_Corrected": "False"
+          }
+        }
+      }
+    },
+    "2023-10-22-03-36-50_S2_48NUL": {
+      "old_file": "2023-10-22-03-36-50_S2_48NUL_ROI_C8_JPS_083_FAST_V1_2023_ms.tif",
+      "redraw_file": "2023-10-22-03-36-50_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023_ms.tif",
+      "input_band_bytes_identical": [
+        true,
+        true,
+        true
+      ],
+      "old_threshold": -0.17669428506054638,
+      "redraw_threshold": -0.17809974398581296,
+      "cloud_fraction": 0.0,
+      "redraw_output_reconstructed_exactly": true,
+      "T": {
+        "1": {
+          "buffered": {
+            "initial_contours": {
+              "n": 14,
+              "std_m": 52.30843048637113,
+              "range_m": 110.85292730040555,
+              "median_m": 225.99608829405855,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 14,
+              "std_m": 52.30843048637113,
+              "range_m": 110.85292730040555,
+              "median_m": 225.99608829405855,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 14,
+              "std_m": 52.30843048637113,
+              "range_m": 110.85292730040555,
+              "median_m": 225.99608829405855,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 14,
+              "std_m": 52.30843048637113,
+              "range_m": 110.85292730040555,
+              "median_m": 225.99608829405855,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 6,
+                  "std_m": 4.128535661766885,
+                  "range_m": 10.875495008992544,
+                  "median_m": 120.18694470107488,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 29.768711109867656
+              },
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 8,
+                  "std_m": 1.0813678619796703,
+                  "range_m": 2.7025927351416215,
+                  "median_m": 227.66619757462655,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 77.55067621965391
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 20,
+              "std_m": 86.67570779724208,
+              "range_m": 224.7854113288842,
+              "median_m": 123.76538112868369,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 20,
+              "std_m": 86.67570779724208,
+              "range_m": 224.7854113288842,
+              "median_m": 123.76538112868369,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 20,
+              "std_m": 86.67570779724208,
+              "range_m": 224.7854113288842,
+              "median_m": 123.76538112868369,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 20,
+              "std_m": 86.67570779724208,
+              "range_m": 224.7854113288842,
+              "median_m": 123.76538112868369,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 12,
+                  "std_m": 51.749703256835616,
+                  "range_m": 124.80797903747121,
+                  "median_m": 72.14299881273129,
+                  "valid": false
+                },
+                "median_transect_position_distance_from_reference_m": 77.74119602925745
+              },
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 8,
+                  "std_m": 1.0813678619796703,
+                  "range_m": 2.7025927351416215,
+                  "median_m": 227.66619757462655,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 77.55067621965391
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2023-10-22",
+            "Transect_ID": "1",
+            "Satellite": "S2",
+            "Source_File": "2023-10-22-03-36-50_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023_ms.tif",
+            "Cross_Shore_Distance_m": "",
+            "Valid": "False",
+            "Tide_Corrected": "False"
+          }
+        },
+        "2": {
+          "buffered": {
+            "initial_contours": {
+              "n": 14,
+              "std_m": 43.56780001158406,
+              "range_m": 90.65697870038154,
+              "median_m": 156.40983447263386,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 14,
+              "std_m": 43.56780001158406,
+              "range_m": 90.65697870038154,
+              "median_m": 156.40983447263386,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 14,
+              "std_m": 43.56780001158406,
+              "range_m": 90.65697870038154,
+              "median_m": 156.40983447263386,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 14,
+              "std_m": 43.56780001158406,
+              "range_m": 90.65697870038154,
+              "median_m": 156.40983447263386,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 0.39499127587470656,
+                  "range_m": 1.2133711764048343,
+                  "median_m": 113.2397563469921,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 36.71077440989328
+              },
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 1.6903787510314832,
+                  "range_m": 4.8442218363373115,
+                  "median_m": 200.02181233989026,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 49.95449664897109
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 14,
+              "std_m": 43.56780001158406,
+              "range_m": 90.65697870038154,
+              "median_m": 156.40983447263386,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 14,
+              "std_m": 43.56780001158406,
+              "range_m": 90.65697870038154,
+              "median_m": 156.40983447263386,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 14,
+              "std_m": 43.56780001158406,
+              "range_m": 90.65697870038154,
+              "median_m": 156.40983447263386,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 14,
+              "std_m": 43.56780001158406,
+              "range_m": 90.65697870038154,
+              "median_m": 156.40983447263386,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 0,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 0.39499127587470656,
+                  "range_m": 1.2133711764048343,
+                  "median_m": 113.2397563469921,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 36.71077440989328
+              },
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 1.6903787510314832,
+                  "range_m": 4.8442218363373115,
+                  "median_m": 200.02181233989026,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 49.95449664897109
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2023-10-22",
+            "Transect_ID": "2",
+            "Satellite": "S2",
+            "Source_File": "2023-10-22-03-36-50_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023_ms.tif",
+            "Cross_Shore_Distance_m": "",
+            "Valid": "False",
+            "Tide_Corrected": "False"
+          }
+        },
+        "3": {
+          "buffered": {
+            "initial_contours": {
+              "n": 36,
+              "std_m": 63.734217326684664,
+              "range_m": 206.7570389019288,
+              "median_m": 174.97575309963827,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 36,
+              "std_m": 63.734217326684664,
+              "range_m": 206.7570389019288,
+              "median_m": 174.97575309963827,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 36,
+              "std_m": 63.734217326684664,
+              "range_m": 206.7570389019288,
+              "median_m": 174.97575309963827,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 36,
+              "std_m": 63.734217326684664,
+              "range_m": 206.7570389019288,
+              "median_m": 174.97575309963827,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 6,
+                "geometry": {
+                  "n": 23,
+                  "std_m": 50.811701394110095,
+                  "range_m": 195.42436141942594,
+                  "median_m": 166.9948051954667,
+                  "valid": false
+                },
+                "median_transect_position_distance_from_reference_m": 16.948995857464773
+              },
+              {
+                "component": 7,
+                "geometry": {
+                  "n": 8,
+                  "std_m": 11.124317064465385,
+                  "range_m": 31.87290117823366,
+                  "median_m": 229.11422171339498,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 78.90097007097722
+              },
+              {
+                "component": 8,
+                "geometry": {
+                  "n": 5,
+                  "std_m": 10.252980643898406,
+                  "range_m": 27.598960274610093,
+                  "median_m": 66.49806438725027,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 83.27685692883486
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 55,
+              "std_m": 91.59191519102329,
+              "range_m": 287.5920263821647,
+              "median_m": 147.33069987248675,
+              "valid": false
+            },
+            "after_minimum_length": {
+              "n": 55,
+              "std_m": 91.59191519102329,
+              "range_m": 287.5920263821647,
+              "median_m": 147.33069987248675,
+              "valid": false
+            },
+            "after_cloud_clearance": {
+              "n": 55,
+              "std_m": 91.59191519102329,
+              "range_m": 287.5920263821647,
+              "median_m": 147.33069987248675,
+              "valid": false
+            },
+            "after_nodata_clearance": {
+              "n": 55,
+              "std_m": 91.59191519102329,
+              "range_m": 287.5920263821647,
+              "median_m": 147.33069987248675,
+              "valid": false
+            },
+            "components": [
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 55,
+                  "std_m": 91.59191519102329,
+                  "range_m": 287.5920263821647,
+                  "median_m": 147.33069987248675,
+                  "valid": false
+                },
+                "median_transect_position_distance_from_reference_m": 2.6621050541218017
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2023-10-22",
+            "Transect_ID": "3",
+            "Satellite": "S2",
+            "Source_File": "2023-10-22-03-36-50_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023_ms.tif",
+            "Cross_Shore_Distance_m": "",
+            "Valid": "False",
+            "Tide_Corrected": "False"
+          }
+        },
+        "4": {
+          "buffered": {
+            "initial_contours": {
+              "n": 7,
+              "std_m": 1.1343635694034937,
+              "range_m": 2.8873779563069206,
+              "median_m": 205.58862006498302,
+              "valid": true
+            },
+            "after_minimum_length": {
+              "n": 7,
+              "std_m": 1.1343635694034937,
+              "range_m": 2.8873779563069206,
+              "median_m": 205.58862006498302,
+              "valid": true
+            },
+            "after_cloud_clearance": {
+              "n": 7,
+              "std_m": 1.1343635694034937,
+              "range_m": 2.8873779563069206,
+              "median_m": 205.58862006498302,
+              "valid": true
+            },
+            "after_nodata_clearance": {
+              "n": 7,
+              "std_m": 1.1343635694034937,
+              "range_m": 2.8873779563069206,
+              "median_m": 205.58862006498302,
+              "valid": true
+            },
+            "components": [
+              {
+                "component": 11,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 1.1343635694034937,
+                  "range_m": 2.8873779563069206,
+                  "median_m": 205.58862006498302,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 55.58329274642377
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 7,
+              "std_m": 1.1343635694034937,
+              "range_m": 2.8873779563069206,
+              "median_m": 205.58862006498302,
+              "valid": true
+            },
+            "after_minimum_length": {
+              "n": 7,
+              "std_m": 1.1343635694034937,
+              "range_m": 2.8873779563069206,
+              "median_m": 205.58862006498302,
+              "valid": true
+            },
+            "after_cloud_clearance": {
+              "n": 7,
+              "std_m": 1.1343635694034937,
+              "range_m": 2.8873779563069206,
+              "median_m": 205.58862006498302,
+              "valid": true
+            },
+            "after_nodata_clearance": {
+              "n": 7,
+              "std_m": 1.1343635694034937,
+              "range_m": 2.8873779563069206,
+              "median_m": 205.58862006498302,
+              "valid": true
+            },
+            "components": [
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 7,
+                  "std_m": 1.1343635694034937,
+                  "range_m": 2.8873779563069206,
+                  "median_m": 205.58862006498302,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 55.58329274642377
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2023-10-22",
+            "Transect_ID": "4",
+            "Satellite": "S2",
+            "Source_File": "2023-10-22-03-36-50_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023_ms.tif",
+            "Cross_Shore_Distance_m": "205.588620",
+            "Valid": "True",
+            "Tide_Corrected": "False"
+          }
+        },
+        "5": {
+          "buffered": {
+            "initial_contours": {
+              "n": 6,
+              "std_m": 3.2577807030539407,
+              "range_m": 10.532328008835947,
+              "median_m": 208.5923725899463,
+              "valid": true
+            },
+            "after_minimum_length": {
+              "n": 6,
+              "std_m": 3.2577807030539407,
+              "range_m": 10.532328008835947,
+              "median_m": 208.5923725899463,
+              "valid": true
+            },
+            "after_cloud_clearance": {
+              "n": 6,
+              "std_m": 3.2577807030539407,
+              "range_m": 10.532328008835947,
+              "median_m": 208.5923725899463,
+              "valid": true
+            },
+            "after_nodata_clearance": {
+              "n": 6,
+              "std_m": 3.2577807030539407,
+              "range_m": 10.532328008835947,
+              "median_m": 208.5923725899463,
+              "valid": true
+            },
+            "components": [
+              {
+                "component": 11,
+                "geometry": {
+                  "n": 6,
+                  "std_m": 3.2577807030539407,
+                  "range_m": 10.532328008835947,
+                  "median_m": 208.5923725899463,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 58.569556865291666
+              }
+            ]
+          },
+          "unbuffered_diagnostic_only": {
+            "initial_contours": {
+              "n": 6,
+              "std_m": 3.2577807030539407,
+              "range_m": 10.532328008835947,
+              "median_m": 208.5923725899463,
+              "valid": true
+            },
+            "after_minimum_length": {
+              "n": 6,
+              "std_m": 3.2577807030539407,
+              "range_m": 10.532328008835947,
+              "median_m": 208.5923725899463,
+              "valid": true
+            },
+            "after_cloud_clearance": {
+              "n": 6,
+              "std_m": 3.2577807030539407,
+              "range_m": 10.532328008835947,
+              "median_m": 208.5923725899463,
+              "valid": true
+            },
+            "after_nodata_clearance": {
+              "n": 6,
+              "std_m": 3.2577807030539407,
+              "range_m": 10.532328008835947,
+              "median_m": 208.5923725899463,
+              "valid": true
+            },
+            "components": [
+              {
+                "component": 1,
+                "geometry": {
+                  "n": 6,
+                  "std_m": 3.2577807030539407,
+                  "range_m": 10.532328008835947,
+                  "median_m": 208.5923725899463,
+                  "valid": true
+                },
+                "median_transect_position_distance_from_reference_m": 58.569556865291666
+              }
+            ]
+          },
+          "csv": {
+            "Date": "2023-10-22",
+            "Transect_ID": "5",
+            "Satellite": "S2",
+            "Source_File": "2023-10-22-03-36-50_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023_ms.tif",
+            "Cross_Shore_Distance_m": "208.592373",
+            "Valid": "True",
+            "Tide_Corrected": "False"
+          }
+        }
+      }
+    }
+  },
+  "unbuffered_note": "Read-only diagnostic, not a permissible original-protocol measurement.",
+  "checked_source_hashes": {
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083\\protocol.json": "b6c3b41231def09486d8f4777cfe826bc886e0153defbe3b23529e3cd2f3addd",
+    "D:\\FYP_Coastal_Erosion\\data\\coastsat\\roi_c8_jps_083_seed_2024\\reference.geojson": "f359784ebee22ccedb1196dca506dd14f01060edc94de698a770a84abcb1d009",
+    "D:\\FYP_Coastal_Erosion\\data\\coastsat\\roi_c8_jps_083_seed_2024\\transects_300m.geojson": "565b5c55da06945680e0d24dea8967c81c56530affb1214a7586a7863dec1035",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083_south_redraw\\protocol.json": "e25a7ec638dfa1dd918dfe6bc80383593cc50389407398ba4b6723bbd59acd19",
+    "D:\\FYP_Coastal_Erosion\\data\\coastsat\\roi_c8_jps_083_south_redraw_seed_2024\\reference.geojson": "f359784ebee22ccedb1196dca506dd14f01060edc94de698a770a84abcb1d009",
+    "D:\\FYP_Coastal_Erosion\\data\\coastsat\\roi_c8_jps_083_south_redraw_seed_2024\\transects_300m.geojson": "aad09fc4886f3ce04082a2e5db861e1036e0cced4ccf722409585c8d60fae5c3",
+    "D:\\FYP_Coastal_Erosion\\results\\coastsat_diagnostics\\roi083_recovery\\drawing_guide.json": "5715173560cd1906fc9bb4e753228acea06795e6de50769ef1d73567741b5ad5",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_FAST_V1_2020\\ROI_C8_JPS_083_FAST_V1_2020_output.pkl": "4129106394dff5231c2c2c54ca63547b0ef245b67345ae3d3ba84cbc13ec8234",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_FAST_V1_2020\\ROI_C8_JPS_083_FAST_V1_2020_metadata.pkl": "69bc116002fef3923d34fbde750bd952f0a97a9065d84717a8d05188fcaee91e",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083\\2020\\extraction_complete.json": "c736a342d5f7e2f37dd05f38d7907ce9580111c9b3d38b30233696094c9f7d4a",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083\\2020\\measurements.csv": "57105a700e29dd59fa0736ff82c7c1311fbcc23b2d48fbdcd3c33908df35d51f",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2020\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2020_output.pkl": "73aae128c68b6eb324691782cac2116b8914181d50f3c323afd52fdc238e6418",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2020\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2020_metadata.pkl": "fa88d9cc89c009beb66148ae1199a6f996e6e9a7971060dfe65782f60c4ce55a",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083_south_redraw\\2020\\extraction_complete.json": "76e7a7a557cc479d87a9f58e80e96f6603c7d4c89cd1c7c052799e01b281b36d",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083_south_redraw\\2020\\measurements.csv": "ab85a974731ca69294b3a48bc59858169957d93b061ea9f0f64c304481882e81",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_FAST_V1_2021\\ROI_C8_JPS_083_FAST_V1_2021_output.pkl": "84e4213d182c20b0a79d70fe2e972a68c439972bb8c729b0f33d6afedceb6874",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_FAST_V1_2021\\ROI_C8_JPS_083_FAST_V1_2021_metadata.pkl": "ce873cc229a71c6be1eab5a5a2bbd9099a1d667a7ee1147a30e364d03596b69f",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083\\2021\\extraction_complete.json": "2db9a562f1a42324f6b8a1170d65cafa9f5a1c43f1af962a63855ddf112d82b3",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083\\2021\\measurements.csv": "03b19c5d527c831fd5bf04659ddaa5c837d5353783d58731c4c52a9060a3afd7",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2021\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2021_output.pkl": "e3bee65411beb3a0b1aac5c5e5e5bc807a6e95fc1a7a64dbc5d8e1eea175ac2d",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2021\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2021_metadata.pkl": "c71d1f377eb07e9f6f2b25f52256415b3ff39dc89ef7ab46e50e85c0420bf424",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083_south_redraw\\2021\\extraction_complete.json": "569e112cbeb7bbf72a003d9b90b8cdb435598b609a6854334dbc05fb463ac2e7",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083_south_redraw\\2021\\measurements.csv": "31929e8c2c0b3ef8a06f18438fd6d768d56216a7a517b7945e1a75591693e661",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_FAST_V1_2022\\ROI_C8_JPS_083_FAST_V1_2022_output.pkl": "9c2f6b4eae83c8800123aa828c79e144bc60feeb9a85203102a8397de3fb2e63",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_FAST_V1_2022\\ROI_C8_JPS_083_FAST_V1_2022_metadata.pkl": "6c92b206c2d7ed070db5c17450a6e1b89f54a0083fda5c65139b5efecbce62ee",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083\\2022\\extraction_complete.json": "d892aecca3698bb78c56d3f58b1d4cbf28a30efd1fb217cc03d541dda5f9075b",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083\\2022\\measurements.csv": "10fecf2cb284cae1dbfebaaae5326bf8fbf51bd245765a1fb7f17d8be4590452",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2022\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2022_output.pkl": "1876b8b67115665ab78b2726c041cc1c4f9dc4f065a6a55be33d79a4b1ed95e8",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2022\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2022_metadata.pkl": "f335dd625e85a891affbcc64fc544eb977549749732c88b6fe617714ea187209",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083_south_redraw\\2022\\extraction_complete.json": "b5df771af646146be1e5d2a6216b640ad359e2c0a3ea077fdebc834153e8782e",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083_south_redraw\\2022\\measurements.csv": "6cbc5ee53158076981129e239a917ea82cfb6399a88a4e54699ec0bca8f441d2",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_FAST_V1_2023\\ROI_C8_JPS_083_FAST_V1_2023_output.pkl": "2f6c6882659d8bd8bf91800816c13441a146ee0fa4a3cf65dc24ee21597ab0dd",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_FAST_V1_2023\\ROI_C8_JPS_083_FAST_V1_2023_metadata.pkl": "2c4c06cfa2fa9b1370990c628548f69c41d0ee64b7ad2f11558b792821995557",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083\\2023\\extraction_complete.json": "477a20776387a3e5c3f12c4d13b952fe80e2427ad7f07f42124df1df51eaed4c",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083\\2023\\measurements.csv": "f362147b3364015d4b2533ab2dd41f4b8f1e4fda79c57be5d185bcc42d60d34c",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023_output.pkl": "4e221ed88cf44166444665f28400086ab561cd28bbf1e7280091662ced1db4ba",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023_metadata.pkl": "4e290805a68dd8a942ab4a1fe44f619d168892c50caa60148683790c189c3f21",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083_south_redraw\\2023\\extraction_complete.json": "306e2ab956a882361115880a6ecb051993b2dabfb376a97ab9a3b48b979e382a",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083_south_redraw\\2023\\measurements.csv": "014764ddd794fd27968aa87002968c6f9ccd4f70848c35e5c73a245beefc7041",
+    "D:\\CoastSat-master\\data\\JPS_BATCH_ROI_C8_JPS_083_2024_V1\\JPS_BATCH_ROI_C8_JPS_083_2024_V1_output.pkl": "7e21e68868a694644ba001497712d93e79682bd7170483f96eca9a1b04540f1d",
+    "D:\\CoastSat-master\\data\\JPS_BATCH_ROI_C8_JPS_083_2024_V1\\JPS_BATCH_ROI_C8_JPS_083_2024_V1_metadata.pkl": "1134540d3883f619362627dce25a0dacf663cfb4a9d12d2f41277d78ed5cc8a4",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083\\2024\\extraction_complete.json": "8290e5398b615bade7fe3a66ff15b891e527f1099f7fec8a0ba4217d26ab4286",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083\\2024\\measurements.csv": "41b43b6f5b31e0cbe10e36cefc5fe24f50e1520b83b5ac246f3cea8be6f24cff",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_output.pkl": "e417d7c971af03394c4fb10de36cebd15dd16ba801fe1ea2122ffabe4ef7e693",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_metadata.pkl": "3a3103eb61efd3b71625cd743242df9072b437b3273cb53317c15724383cc8cd",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083_south_redraw\\2024\\extraction_complete.json": "c13c4482e437549c80b7d390fde47c61d8f3dd61c29b7ce2caf4ea516a0cec6d",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083_south_redraw\\2024\\measurements.csv": "953fe5332f2cfaad2ecaabc9a40b3cec5d59a13e1f3876f4e57750137f059430",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_FAST_V1_2025\\ROI_C8_JPS_083_FAST_V1_2025_output.pkl": "c194a15fc09adfc29539242e717af6d7f411ab52ed0a01c1a7e69ad546493344",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_FAST_V1_2025\\ROI_C8_JPS_083_FAST_V1_2025_metadata.pkl": "ed29669b752a02bef1013f3f63abc140f286fa688670d2c0c01ddbe6791cd895",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083\\2025\\extraction_complete.json": "471b40b8d17a05e714007e4ba226cdbd5d281a54b9a28521b1a5beafbba39cce",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083\\2025\\measurements.csv": "1e0aa14736339ef56e002ac790ebd73b23ff6046e45a45b0557e8060ed23d602",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2025\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2025_output.pkl": "2042ad3c889a352c1810423a267ad8c9b4f7a2417eeb0a3bb011828cac8fb8e1",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2025\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2025_metadata.pkl": "effe475c2d96bdf0e50db3902fc2a82fe910a983a1e5b24f32f9c78da628bd67",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083_south_redraw\\2025\\extraction_complete.json": "6b188bb41c6c85507b9eecbf4dc031002e0bc095632da9bfefdafaf8934d4f78",
+    "D:\\FYP_Coastal_Erosion\\results\\shoreline_pipeline\\monthly_v1\\roi_c8_jps_083_south_redraw\\2025\\measurements.csv": "69bd9ac7d8c4694b83c3d8d4d9967b489ba4409ce85bd8bdd0a1792ef8bfe8c2",
+    "D:\\CoastSat-master\\data\\JPS_BATCH_ROI_C8_JPS_083_2024_V1\\S2\\ms\\2024-06-23-03-36-53_S2_48NUL_JPS_BATCH_ROI_C8_JPS_083_2024_V1_ms.tif": "5e8e9381b73727da9df559a86744ed220da54fcf5958ee89b6c1e09c495584f9",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024\\S2\\ms\\2024-06-23-03-36-53_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_ms.tif": "5e8e9381b73727da9df559a86744ed220da54fcf5958ee89b6c1e09c495584f9",
+    "D:\\CoastSat-master\\data\\JPS_BATCH_ROI_C8_JPS_083_2024_V1\\S2\\swir\\2024-06-23-03-36-53_S2_48NUL_JPS_BATCH_ROI_C8_JPS_083_2024_V1_swir.tif": "c1c74fdb763bb0d14ebfb5a29a50f7aaa2767434ec62e9fcf6a8b7b54f3ea475",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024\\S2\\swir\\2024-06-23-03-36-53_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_swir.tif": "c1c74fdb763bb0d14ebfb5a29a50f7aaa2767434ec62e9fcf6a8b7b54f3ea475",
+    "D:\\CoastSat-master\\data\\JPS_BATCH_ROI_C8_JPS_083_2024_V1\\S2\\mask\\2024-06-23-03-36-53_S2_48NUL_JPS_BATCH_ROI_C8_JPS_083_2024_V1_mask.tif": "9d6dfb3e333f622241aecdc2563b96a55d11cce27d144145d80d10320a305ef8",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024\\S2\\mask\\2024-06-23-03-36-53_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_mask.tif": "9d6dfb3e333f622241aecdc2563b96a55d11cce27d144145d80d10320a305ef8",
+    "D:\\CoastSat-master\\data\\JPS_BATCH_ROI_C8_JPS_083_2024_V1\\S2\\ms\\2024-06-18-03-36-51_S2_48NUL_JPS_BATCH_ROI_C8_JPS_083_2024_V1_ms.tif": "fe0f66f7184e28b7bb2ab06e0a53e1633b80ad9bee3a441554cfa2d232fcc698",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024\\S2\\ms\\2024-06-18-03-36-51_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_ms.tif": "fe0f66f7184e28b7bb2ab06e0a53e1633b80ad9bee3a441554cfa2d232fcc698",
+    "D:\\CoastSat-master\\data\\JPS_BATCH_ROI_C8_JPS_083_2024_V1\\S2\\swir\\2024-06-18-03-36-51_S2_48NUL_JPS_BATCH_ROI_C8_JPS_083_2024_V1_swir.tif": "efb7c7b864ee5872b34c0e54727906e137dbce7eb0a259cb60ac8bd40830bb68",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024\\S2\\swir\\2024-06-18-03-36-51_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_swir.tif": "efb7c7b864ee5872b34c0e54727906e137dbce7eb0a259cb60ac8bd40830bb68",
+    "D:\\CoastSat-master\\data\\JPS_BATCH_ROI_C8_JPS_083_2024_V1\\S2\\mask\\2024-06-18-03-36-51_S2_48NUL_JPS_BATCH_ROI_C8_JPS_083_2024_V1_mask.tif": "9d6dfb3e333f622241aecdc2563b96a55d11cce27d144145d80d10320a305ef8",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024\\S2\\mask\\2024-06-18-03-36-51_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_mask.tif": "9d6dfb3e333f622241aecdc2563b96a55d11cce27d144145d80d10320a305ef8",
+    "D:\\CoastSat-master\\data\\JPS_BATCH_ROI_C8_JPS_083_2024_V1\\L8\\ms\\2024-08-19-03-21-45_L8_126057_JPS_BATCH_ROI_C8_JPS_083_2024_V1_ms.tif": "edc30d0c926b1f9aabe27de2eff6c293d3503b2df75e0b6b507dfc881fd2df11",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024\\L8\\ms\\2024-08-19-03-21-45_L8_126057_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_ms.tif": "edc30d0c926b1f9aabe27de2eff6c293d3503b2df75e0b6b507dfc881fd2df11",
+    "D:\\CoastSat-master\\data\\JPS_BATCH_ROI_C8_JPS_083_2024_V1\\L8\\pan\\2024-08-19-03-21-45_L8_126057_JPS_BATCH_ROI_C8_JPS_083_2024_V1_pan.tif": "a26e1ce9fc35711cc1b8fac06c380a8ec31cbd7c9807c2f35adc8c1f58e5ef79",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024\\L8\\pan\\2024-08-19-03-21-45_L8_126057_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_pan.tif": "a26e1ce9fc35711cc1b8fac06c380a8ec31cbd7c9807c2f35adc8c1f58e5ef79",
+    "D:\\CoastSat-master\\data\\JPS_BATCH_ROI_C8_JPS_083_2024_V1\\L8\\mask\\2024-08-19-03-21-45_L8_126057_JPS_BATCH_ROI_C8_JPS_083_2024_V1_mask.tif": "f7ad8ef6a9c5957944a76a77bb9bcf89fd361f4ebd6e8d0f6b0e193d13fd1b22",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024\\L8\\mask\\2024-08-19-03-21-45_L8_126057_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024_mask.tif": "f7ad8ef6a9c5957944a76a77bb9bcf89fd361f4ebd6e8d0f6b0e193d13fd1b22",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_FAST_V1_2023\\S2\\ms\\2023-03-11-03-36-44_S2_48NUL_ROI_C8_JPS_083_FAST_V1_2023_ms.tif": "7a65cfa9e85c1814346d9bf96ffc8655483bf3edbaf2d8e34a159373f4c75517",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023\\S2\\ms\\2023-03-11-03-36-44_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023_ms.tif": "7a65cfa9e85c1814346d9bf96ffc8655483bf3edbaf2d8e34a159373f4c75517",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_FAST_V1_2023\\S2\\swir\\2023-03-11-03-36-44_S2_48NUL_ROI_C8_JPS_083_FAST_V1_2023_swir.tif": "9d1d56aea6ddff33a489f25773018d5a01d439133d9d478e7784295fb9a55d7b",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023\\S2\\swir\\2023-03-11-03-36-44_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023_swir.tif": "9d1d56aea6ddff33a489f25773018d5a01d439133d9d478e7784295fb9a55d7b",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_FAST_V1_2023\\S2\\mask\\2023-03-11-03-36-44_S2_48NUL_ROI_C8_JPS_083_FAST_V1_2023_mask.tif": "9d6dfb3e333f622241aecdc2563b96a55d11cce27d144145d80d10320a305ef8",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023\\S2\\mask\\2023-03-11-03-36-44_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023_mask.tif": "9d6dfb3e333f622241aecdc2563b96a55d11cce27d144145d80d10320a305ef8",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_FAST_V1_2023\\S2\\ms\\2023-10-22-03-36-50_S2_48NUL_ROI_C8_JPS_083_FAST_V1_2023_ms.tif": "8ccb7d04d9d853fa9f509aa800aacef585c71dfbd3405fbd4d25d4757dd1e0e5",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023\\S2\\ms\\2023-10-22-03-36-50_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023_ms.tif": "8ccb7d04d9d853fa9f509aa800aacef585c71dfbd3405fbd4d25d4757dd1e0e5",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_FAST_V1_2023\\S2\\swir\\2023-10-22-03-36-50_S2_48NUL_ROI_C8_JPS_083_FAST_V1_2023_swir.tif": "64a068128637a79fdfd01a353335b0b81e360b6314ea5c86e082e97eadd958ac",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023\\S2\\swir\\2023-10-22-03-36-50_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023_swir.tif": "64a068128637a79fdfd01a353335b0b81e360b6314ea5c86e082e97eadd958ac",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_FAST_V1_2023\\S2\\mask\\2023-10-22-03-36-50_S2_48NUL_ROI_C8_JPS_083_FAST_V1_2023_mask.tif": "9d6dfb3e333f622241aecdc2563b96a55d11cce27d144145d80d10320a305ef8",
+    "D:\\CoastSat-master\\data\\ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023\\S2\\mask\\2023-10-22-03-36-50_S2_48NUL_ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2023_mask.tif": "9d6dfb3e333f622241aecdc2563b96a55d11cce27d144145d80d10320a305ef8"
+  }
+}

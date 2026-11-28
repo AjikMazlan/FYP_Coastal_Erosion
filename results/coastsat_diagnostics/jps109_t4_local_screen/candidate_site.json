@@ -1,0 +1,17 @@
+﻿{
+    "id":  "roi_c9_jps_109_t4_local",
+    "name":  "Pantai Teluk Lipat (Segmen T4 Setempat)",
+    "input_prefix":  "ROI_C9_JPS_109_T4_LOCAL_FAST_V1",
+    "base_config":  "configs/coastsat/jps_batch_2024_v1/roi_c9_jps_109.json",
+    "reference":  "results/coastsat_diagnostics/jps109_t4_local_screen/reference.geojson",
+    "transects":  "results/coastsat_diagnostics/jps109_t4_local_screen/transects_300m.geojson",
+    "existing_inputs":  {
+                            "2020":  "ROI_C9_JPS_109_T4_LOCAL_FAST_V1_2020",
+                            "2021":  "ROI_C9_JPS_109_T4_LOCAL_FAST_V1_2021",
+                            "2022":  "ROI_C9_JPS_109_T4_LOCAL_FAST_V1_2022",
+                            "2023":  "ROI_C9_JPS_109_T4_LOCAL_FAST_V1_2023",
+                            "2024":  "ROI_C9_JPS_109_T4_LOCAL_FAST_V1_2024",
+                            "2025":  "ROI_C9_JPS_109_T4_LOCAL_FAST_V1_2025"
+                        },
+    "review_audit":  "results/coastsat_diagnostics/jps109_t4_local_screen/screen_summary.json"
+}

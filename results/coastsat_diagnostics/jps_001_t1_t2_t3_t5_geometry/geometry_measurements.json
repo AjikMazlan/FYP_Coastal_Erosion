@@ -1,0 +1,140 @@
+{
+  "site": "roi_c1_jps_001",
+  "reference": "data/coastsat/roi_c1_jps_001_seed_2024/reference.geojson",
+  "measurement_epsg": 32648,
+  "method": "Observed points from each scene; nearest distance from chord to the corresponding reference section between its transect crossings, at intervals <= 1 metre.",
+  "scenes": {
+    "2024-11-03": {
+      "source_file": "2024-11-03-03-46-33_S2_47NRG_JPS_BATCH_ROI_C1_JPS_001_2024_V1_ms.tif",
+      "raster_epsg": 32647,
+      "connections": {
+        "T1-T2": {
+          "length_m": 167.34111410982842,
+          "max_offset_reference_m": 34.682003967641286,
+          "median_offset_reference_m": 29.08038525262085,
+          "reference_intersections_chord_max_offset_m": 2.708371876803711,
+          "max_offset_position_utm": [
+            227871.0962252553,
+            646115.091698422
+          ],
+          "observed_points_utm": [
+            [
+              227745.15112278913,
+              646225.2773582707
+            ],
+            [
+              227871.0962252553,
+              646115.091698422
+            ]
+          ]
+        },
+        "T2-T3": {
+          "length_m": 344.8603717878496,
+          "max_offset_reference_m": 48.68502949977303,
+          "median_offset_reference_m": 39.4345419712772,
+          "reference_intersections_chord_max_offset_m": 13.11106932118861,
+          "max_offset_position_utm": [
+            227975.16370798674,
+            646037.2695788895
+          ],
+          "observed_points_utm": [
+            [
+              227871.0962252553,
+              646115.091698422
+            ],
+            [
+              228147.27531404258,
+              645908.5637658165
+            ]
+          ]
+        },
+        "T3-T5": {
+          "length_m": 784.775196472324,
+          "max_offset_reference_m": 50.874458472317855,
+          "median_offset_reference_m": 38.24442707780412,
+          "reference_intersections_chord_max_offset_m": 20.374874040512417,
+          "max_offset_position_utm": [
+            228465.68203123138,
+            645808.0188597317
+          ],
+          "observed_points_utm": [
+            [
+              228147.27531404258,
+              645908.5637658165
+            ],
+            [
+              228895.6264307887,
+              645672.253133252
+            ]
+          ]
+        }
+      }
+    },
+    "2024-06-11": {
+      "source_file": "2024-06-11-03-46-38_S2_47NRG_JPS_BATCH_ROI_C1_JPS_001_2024_V1_ms.tif",
+      "raster_epsg": 32647,
+      "connections": {
+        "T1-T2": {
+          "length_m": 167.0387227733746,
+          "max_offset_reference_m": 37.43547809937516,
+          "median_offset_reference_m": 32.701630068421366,
+          "reference_intersections_chord_max_offset_m": 2.708371876803711,
+          "max_offset_position_utm": [
+            227872.707973127,
+            646117.3814037318
+          ],
+          "observed_points_utm": [
+            [
+              227748.0529821195,
+              646228.5707383043
+            ],
+            [
+              227872.707973127,
+              646117.3814037318
+            ]
+          ]
+        },
+        "T2-T3": {
+          "length_m": 351.164877911117,
+          "max_offset_reference_m": 41.87402087052343,
+          "median_offset_reference_m": 32.14267952659428,
+          "reference_intersections_chord_max_offset_m": 13.11106932118861,
+          "max_offset_position_utm": [
+            227970.55300138684,
+            646032.2564668994
+          ],
+          "observed_points_utm": [
+            [
+              227872.707973127,
+              646117.3814037318
+            ],
+            [
+              228137.64220349214,
+              645886.8892670781
+            ]
+          ]
+        },
+        "T3-T5": {
+          "length_m": 787.5146859710702,
+          "max_offset_reference_m": 38.5195345181365,
+          "median_offset_reference_m": 24.565183082870913,
+          "reference_intersections_chord_max_offset_m": 20.374874040512417,
+          "max_offset_position_utm": [
+            228462.938590784,
+            645795.8640926018
+          ],
+          "observed_points_utm": [
+            [
+              228137.64220349214,
+              645886.8892670781
+            ],
+            [
+              228896.02549694182,
+              645674.6767301334
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

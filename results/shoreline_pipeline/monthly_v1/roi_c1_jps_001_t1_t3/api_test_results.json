@@ -1,0 +1,122 @@
+{
+  "site_id": "roi_c1_jps_001_t1_t3",
+  "site": "Pantai Teluk Budu (Barat JPS 001, T1-T3)",
+  "listed_http": 200,
+  "transect_length_m": {
+    "1": 299.9999999999338,
+    "2": 300.00000000008515,
+    "3": 299.99999999993815
+  },
+  "tests": [
+    {
+      "year": 2025,
+      "http": 200,
+      "points": 3,
+      "transect_ids": [
+        1,
+        2,
+        3
+      ],
+      "outside_transects": []
+    },
+    {
+      "year": 2026,
+      "http": 200,
+      "points": 3,
+      "transect_ids": [
+        1,
+        2,
+        3
+      ],
+      "outside_transects": []
+    },
+    {
+      "year": 2027,
+      "http": 200,
+      "points": 3,
+      "transect_ids": [
+        1,
+        2,
+        3
+      ],
+      "outside_transects": []
+    },
+    {
+      "year": 2028,
+      "http": 200,
+      "points": 3,
+      "transect_ids": [
+        1,
+        2,
+        3
+      ],
+      "outside_transects": []
+    },
+    {
+      "year": 2029,
+      "http": 200,
+      "points": 3,
+      "transect_ids": [
+        1,
+        2,
+        3
+      ],
+      "outside_transects": []
+    },
+    {
+      "year": 2030,
+      "http": 200,
+      "points": 3,
+      "transect_ids": [
+        1,
+        2,
+        3
+      ],
+      "outside_transects": []
+    },
+    {
+      "year": 2031,
+      "http": 200,
+      "points": 3,
+      "transect_ids": [
+        1,
+        2,
+        3
+      ],
+      "outside_transects": []
+    },
+    {
+      "year": 2032,
+      "http": 200,
+      "points": 3,
+      "transect_ids": [
+        1,
+        2,
+        3
+      ],
+      "outside_transects": []
+    },
+    {
+      "year": 2033,
+      "http": 200,
+      "points": 3,
+      "transect_ids": [
+        1,
+        2,
+        3
+      ],
+      "outside_transects": []
+    },
+    {
+      "year": 2034,
+      "http": 200,
+      "points": 3,
+      "transect_ids": [
+        1,
+        2,
+        3
+      ],
+      "outside_transects": []
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "site_proposal": {
+    "id": "roi_c8_jps_083_south_guide",
+    "name": "Pantai Selatan Muara Mercang (P1-P5)",
+    "input_prefix": "ROI_C8_JPS_083_SOUTH_GUIDE_FAST_V1",
+    "base_config": "configs/coastsat/jps_batch_2024_v1/roi_c8_jps_083.json",
+    "reference": "data/coastsat/roi_c8_jps_083_south_guide_seed_2024/reference.geojson",
+    "transects": "data/coastsat/roi_c8_jps_083_south_guide_seed_2024/transects_300m.geojson",
+    "existing_inputs": {
+      "2024": "ROI_C8_JPS_083_SOUTH_GUIDE_FAST_V1_2024"
+    }
+  },
+  "method": "Exact screened P1-P5 endpoints copied in land-to-sea order without recentering on the reference.",
+  "reference": "Byte-for-byte copy of the original complete reference that generated both frozen screening caches. No reference crop or shift was screened or applied.",
+  "reference_sha256": "f359784ebee22ccedb1196dca506dd14f01060edc94de698a770a84abcb1d009",
+  "transect_sha256": "06b6633ceda075e3b2cf04c94507ddd31442686ef0d55384ef6348b9ebb52962",
+  "reference_buffer_m": 100,
+  "intersection_qc": {
+    "along_dist": 25,
+    "min_points": 3,
+    "max_std": 15,
+    "max_range": 40,
+    "min_chainage": 0,
+    "multiple_inter": "nan",
+    "auto_prc": 0.1
+  },
+  "minimum_months_per_year": 6,
+  "reference_image": "2024-06-23-03-36-53_S2_48NUL_JPS_BATCH_ROI_C8_JPS_083_2024_V1_ms.tif",
+  "overlay": "results/coastsat_diagnostics/roi083_south_guide/pipeline_geometry.png",
+  "overlay_sha256": "ebabf6db7957c80d3594d01e814ef275481d1dac27e574de11bc9d481130e8b2",
+  "expected_cross_cache_screening": {
+    "2020": {
+      "P1": 11,
+      "P2": 11,
+      "P3": 11,
+      "P4": 11,
+      "P5": 11
+    },
+    "2021": {
+      "P1": 10,
+      "P2": 10,
+      "P3": 9,
+      "P4": 9,
+      "P5": 9
+    },
+    "2022": {
+      "P1": 11,
+      "P2": 11,
+      "P3": 11,
+      "P4": 11,
+      "P5": 11
+    },
+    "2023": {
+      "P1": 10,
+      "P2": 10,
+      "P3": 9,
+      "P4": 9,
+      "P5": 9
+    },
+    "2024": {
+      "P1": 9,
+      "P2": 9,
+      "P3": 8,
+      "P4": 10,
+      "P5": 10
+    },
+    "2025": {
+      "P1": 10,
+      "P2": 11,
+      "P3": 10,
+      "P4": 10,
+      "P5": 10
+    }
+  },
+  "screening_note": "The counts are historical intersections with original and redraw frozen caches, not new run output.",
+  "transects": {
+    "1": {
+      "guide_anchor": [
+        312523.79338523885,
+        554885.0
+      ],
+      "guide_anchor_lon_lat": [
+        103.30900340763007,
+        5.017900272238879
+      ],
+      "old_reference_crossing": [
+        312471.5212523471,
+        554855.3707902852
+      ],
+      "guide_anchor_to_old_reference_crossing_m": 60.0854886422529,
+      "endpoint_order": "land to sea",
+      "length_m": 299.99999999994503
+    },
+    "2": {
+      "guide_anchor": [
+        312618.3219961247,
+        554720.0
+      ],
+      "guide_anchor_lon_lat": [
+        103.30985962461588,
+        5.0164104405291265
+      ],
+      "old_reference_crossing": [
+        312567.3800701598,
+        554688.7955679813
+      ],
+      "guide_anchor_to_old_reference_crossing_m": 59.739404069860036,
+      "endpoint_order": "land to sea",
+      "length_m": 299.9999999999923
+    },
+    "3": {
+      "guide_anchor": [
+        312702.0221526194,
+        554555.0
+      ],
+      "guide_anchor_lon_lat": [
+        103.3106181956616,
+        5.014920353871882
+      ],
+      "old_reference_crossing": [
+        312646.65563256503,
+        554524.2958419919
+      ],
+      "guide_anchor_to_old_reference_crossing_m": 63.31032192237481,
+      "endpoint_order": "land to sea",
+      "length_m": 300.0000000000322
+    },
+    "4": {
+      "guide_anchor": [
+        312795.06873447634,
+        554390.0
+      ],
+      "guide_anchor_lon_lat": [
+        103.31146103995376,
+        5.013430482840787
+      ],
+      "old_reference_crossing": [
+        312734.72559434193,
+        554355.4950819194
+      ],
+      "guide_anchor_to_old_reference_crossing_m": 69.51175391998814,
+      "endpoint_order": "land to sea",
+      "length_m": 300.0000000000207
+    },
+    "5": {
+      "guide_anchor": [
+        312885.353693739,
+        554225.0
+      ],
+      "guide_anchor_lon_lat": [
+        103.31227897790818,
+        5.011940545083959
+      ],
+      "old_reference_crossing": [
+        312834.0514049409,
+        554193.8884183131
+      ],
+      "guide_anchor_to_old_reference_crossing_m": 59.99879457941174,
+      "endpoint_order": "land to sea",
+      "length_m": 300.0000000000093
+    }
+  },
+  "sources_sha256": {
+    "results/coastsat_diagnostics/roi083_recovery/drawing_guide.json": "5715173560cd1906fc9bb4e753228acea06795e6de50769ef1d73567741b5ad5",
+    "results/coastsat_diagnostics/roi083_south_redraw_review/diagnosis.json": "99ea0e7d080a2f1df2267d34e5d60760f4ff32c8a5e2b9d3e801c42515e806f2",
+    "data/coastsat/roi_c8_jps_083_seed_2024/reference.geojson": "f359784ebee22ccedb1196dca506dd14f01060edc94de698a770a84abcb1d009",
+    "data/coastsat/roi_c8_jps_083_south_redraw_seed_2024/reference.geojson": "f359784ebee22ccedb1196dca506dd14f01060edc94de698a770a84abcb1d009"
+  }
+}

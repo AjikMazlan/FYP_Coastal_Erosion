@@ -1,0 +1,61 @@
+{
+  "status": "ready",
+  "model_sha256": "a93a11d71ef078b85bbb61f16658849879794436ea2a128e837c3eead7ddd915",
+  "reference_year": 2024,
+  "holdout_year": 2025,
+  "qc_status": "UNVALIDATED",
+  "sources": [
+    {
+      "year": 2020,
+      "file": "D:\\FYP_Coastal_Erosion\\data\\coastsat\\roi_c1_jps_001_t1_t3\\measurements_2020.csv",
+      "sha256": "67a9f0551e20b2e83c52b10416b46fcc9641cef4763c8e2c8ced6e1905ee5b4a",
+      "rows": 108,
+      "valid_rows": 97
+    },
+    {
+      "year": 2021,
+      "file": "D:\\FYP_Coastal_Erosion\\data\\coastsat\\roi_c1_jps_001_t1_t3\\measurements_2021.csv",
+      "sha256": "6b632d6057069142a032c94aa06e037567d53ffb6955ce4dd33719fa05efbcdc",
+      "rows": 90,
+      "valid_rows": 80
+    },
+    {
+      "year": 2022,
+      "file": "D:\\FYP_Coastal_Erosion\\data\\coastsat\\roi_c1_jps_001_t1_t3\\measurements_2022.csv",
+      "sha256": "dc9ae7b5387ebdd45506e41351a9cdbc22d8e22e084a5eead881e75140babd0c",
+      "rows": 78,
+      "valid_rows": 71
+    },
+    {
+      "year": 2023,
+      "file": "D:\\FYP_Coastal_Erosion\\data\\coastsat\\roi_c1_jps_001_t1_t3\\measurements_2023.csv",
+      "sha256": "51b57536e6e7ae376118fb587c128a925e35d214f9ac1659ace253609270a234",
+      "rows": 114,
+      "valid_rows": 102
+    },
+    {
+      "year": 2024,
+      "file": "D:\\FYP_Coastal_Erosion\\data\\coastsat\\roi_c1_jps_001_t1_t3\\measurements_2024.csv",
+      "sha256": "a7e1da0a0e4d61d7a925789b564b6c2cd5eab9948b121aa44c8b5c81310bd16c",
+      "rows": 114,
+      "valid_rows": 80
+    },
+    {
+      "year": 2025,
+      "file": "D:\\FYP_Coastal_Erosion\\data\\coastsat\\roi_c1_jps_001_t1_t3\\measurements_2025.csv",
+      "sha256": "605f21d823638f0d7df91799444bb24b6330614f8f8e6106644ec658f82cbd6a",
+      "rows": 81,
+      "valid_rows": 71
+    }
+  ],
+  "site_id": "roi_c1_jps_001_t1_t3",
+  "site": "Pantai Teluk Budu (Barat JPS 001, T1-T3)",
+  "model": "results/shoreline_pipeline/monthly_v1/roi_c1_jps_001_t1_t3/candidate_model.joblib",
+  "geometry": "results/shoreline_pipeline/monthly_v1/roi_c1_jps_001_t1_t3/transects.geojson",
+  "geometry_sha256": "0ae937856c46eebcf412b11f2f71efb8d24668b739389952155d3591b929984d",
+  "transect_ids": [
+    1,
+    2,
+    3
+  ]
+}

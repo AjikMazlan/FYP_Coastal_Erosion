@@ -1,0 +1,34 @@
+{
+  "site": "roi_c10_jps_128",
+  "source_image": "2024-06-18-03-36-51_S2_48NUL_JPS_BATCH_ROI_C10_JPS_128_2024_V1_ms.tif",
+  "reference_offset_method": "Maximum nearest distance to the corresponding section of the saved reference, sampled along the chord at intervals no larger than 1 m.",
+  "source_observed_positions_m": {
+    "3": 202.563122,
+    "4": 210.414146,
+    "5": 209.812551
+  },
+  "results": {
+    "T3-T4": {
+      "connection_length_m": 732.580619698872,
+      "max_offset_to_saved_reference_m": 65.92309061684497,
+      "median_offset_to_saved_reference_m": 57.31006734165033,
+      "max_offset_to_nearest_extracted_point_m": 30.776747860577125,
+      "median_offset_to_nearest_extracted_point_m": 9.79752902933662,
+      "maximum_reference_offset_utm": [
+        329360.41674367903,
+        506106.1349766198
+      ]
+    },
+    "T4-T5": {
+      "connection_length_m": 840.8194144895348,
+      "max_offset_to_saved_reference_m": 68.64109771257276,
+      "median_offset_to_saved_reference_m": 59.31905891862036,
+      "max_offset_to_nearest_extracted_point_m": 40.76452713246197,
+      "median_offset_to_nearest_extracted_point_m": 4.576753660956477,
+      "maximum_reference_offset_utm": [
+        329651.3951064436,
+        505478.50707838725
+      ]
+    }
+  }
+}

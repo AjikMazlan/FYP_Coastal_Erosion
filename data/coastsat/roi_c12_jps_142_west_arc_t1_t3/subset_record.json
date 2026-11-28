@@ -1,0 +1,147 @@
+{
+  "parent_site": "roi_c12_jps_142_west_arc",
+  "site_id": "roi_c12_jps_142_west_arc_t1_t3",
+  "retained_transects": [
+    1,
+    2,
+    3
+  ],
+  "minimum_valid_months": 6,
+  "retained_coverage_months": {
+    "2020": {
+      "1": 12,
+      "2": 12,
+      "3": 11
+    },
+    "2021": {
+      "1": 8,
+      "2": 8,
+      "3": 9
+    },
+    "2022": {
+      "1": 8,
+      "2": 8,
+      "3": 8
+    },
+    "2023": {
+      "1": 10,
+      "2": 10,
+      "3": 10
+    },
+    "2024": {
+      "1": 10,
+      "2": 10,
+      "3": 10
+    },
+    "2025": {
+      "1": 10,
+      "2": 9,
+      "3": 7
+    }
+  },
+  "excluded_transects": {
+    "4": {
+      "reason": "Sambungan T3-T4 merentasi air dan memintas lengkung utara pantai berpasir pada kedua-dua imej. T4 berada di seberang lekukan.",
+      "max_departure_to_registered_reference_m": {
+        "2024-06-18": 126.28602640772826,
+        "2024-09-11": 134.05771169893228
+      }
+    },
+    "5": {
+      "reason": "Liputan kurang daripada enam bulan sah.",
+      "years_below_threshold": {
+        "2021": 4,
+        "2022": 3,
+        "2023": 4,
+        "2024": 1,
+        "2025": 0
+      }
+    }
+  },
+  "geometry_review": {
+    "retained_segment": "Sambungan T1-T2 dan T2-T3 mengikuti jalur pasir lengkung barat pada 18 Jun dan 11 September 2024.",
+    "overlay": "results/coastsat_diagnostics/roi_c12_jps_142_west_arc_t1_t4/registered_transect_overlay.png",
+    "report": "results/coastsat_diagnostics/roi_c12_jps_142_west_arc_t1_t4/geometry_review.json",
+    "registered_reference": "data/coastsat/roi_c12_jps_142_west_arc_seed_2024/reference.geojson",
+    "retained_geometry_sha256": "78325f24f3f70c61ddf149ba65627715cf1bf95392798e58a676048eac3e353b"
+  },
+  "original_files_sha256": {
+    "data/coastsat/roi_c12_jps_142_west_arc_seed_2024/reference.geojson": "8ecbe43dc0703da17aba6c3b2faf310b9b3966bd401d28a3316df071cca29b3e",
+    "data/coastsat/roi_c12_jps_142_west_arc_seed_2024/transects_300m.geojson": "b7ed9e44403b1242a2ec76982af26b854647ddd9701523f33bc1884117d2e6ea",
+    "results/shoreline_pipeline/monthly_v1/roi_c12_jps_142_west_arc/protocol.json": "372bb9c7bd6943d49538599042066e9012a2fec865471157144ec813a2b92c46",
+    "results/coastsat_diagnostics/roi_c12_jps_142_west_arc_t1_t4/geometry_review.json": "6bc2cf24c2837e79695581e755dac69580d196785499856a751d249f20694d2d",
+    "results/coastsat_diagnostics/roi_c12_jps_142_west_arc_t1_t4/registered_transect_overlay.png": "d8900f3b62933ea56c58b85942e605280b12464cc66177e8cea7fd9fb75dad23",
+    "results/shoreline_pipeline/monthly_v1/roi_c12_jps_142_west_arc/2020/measurements.csv": "7923754430a56153d72c680fc0c930c14a61592917af3379cd79ff1ecc3d29e5",
+    "results/shoreline_pipeline/monthly_v1/roi_c12_jps_142_west_arc/2021/measurements.csv": "f5da45e177f1777bbf7d6be89b3edea6f9236c854abd92af80a87232643ad708",
+    "results/shoreline_pipeline/monthly_v1/roi_c12_jps_142_west_arc/2022/measurements.csv": "ff655f3763555957dea8d124f2e8e48cc114420a39049cbb3ac0aa54fe1bd5a1",
+    "results/shoreline_pipeline/monthly_v1/roi_c12_jps_142_west_arc/2023/measurements.csv": "c9db6838abd28679e8069f3a8538cff10853e9a4fa54a3bf93cf40a508cf0787",
+    "results/shoreline_pipeline/monthly_v1/roi_c12_jps_142_west_arc/2024/measurements.csv": "a237f303efd27b18c309b79feef9b77d119da6ebff0ef919e67c60a0fd7630c4",
+    "results/shoreline_pipeline/monthly_v1/roi_c12_jps_142_west_arc/2025/measurements.csv": "94a264172cdcf18872354901c154a9bc0b2ed4ca5423583d94e8352b5b562772"
+  },
+  "measurements": {
+    "2020": {
+      "source": "results/shoreline_pipeline/monthly_v1/roi_c12_jps_142_west_arc/2020/measurements.csv",
+      "source_sha256": "7923754430a56153d72c680fc0c930c14a61592917af3379cd79ff1ecc3d29e5",
+      "subset": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/measurements_2020.csv",
+      "subset_sha256": "90acc756c2ff1b304b0b0c25f83433baefda02637a974f5b4b4704ce2ba6453a",
+      "rows_copied": 81
+    },
+    "2021": {
+      "source": "results/shoreline_pipeline/monthly_v1/roi_c12_jps_142_west_arc/2021/measurements.csv",
+      "source_sha256": "f5da45e177f1777bbf7d6be89b3edea6f9236c854abd92af80a87232643ad708",
+      "subset": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/measurements_2021.csv",
+      "subset_sha256": "e652b310c13b5b4abb88ce4f5b0305eaa7ead35b59759110fcae2bf7bcca2ba0",
+      "rows_copied": 78
+    },
+    "2022": {
+      "source": "results/shoreline_pipeline/monthly_v1/roi_c12_jps_142_west_arc/2022/measurements.csv",
+      "source_sha256": "ff655f3763555957dea8d124f2e8e48cc114420a39049cbb3ac0aa54fe1bd5a1",
+      "subset": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/measurements_2022.csv",
+      "subset_sha256": "c8490963b04b024c57181f5a6fc14f9d264b37ff943fff7fce5726e22400274f",
+      "rows_copied": 78
+    },
+    "2023": {
+      "source": "results/shoreline_pipeline/monthly_v1/roi_c12_jps_142_west_arc/2023/measurements.csv",
+      "source_sha256": "c9db6838abd28679e8069f3a8538cff10853e9a4fa54a3bf93cf40a508cf0787",
+      "subset": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/measurements_2023.csv",
+      "subset_sha256": "b08b00c7fd1c9c07970139dbaf82aed20e3442413ce72a2dbd41cbb1ec3d4514",
+      "rows_copied": 84
+    },
+    "2024": {
+      "source": "results/shoreline_pipeline/monthly_v1/roi_c12_jps_142_west_arc/2024/measurements.csv",
+      "source_sha256": "a237f303efd27b18c309b79feef9b77d119da6ebff0ef919e67c60a0fd7630c4",
+      "subset": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/measurements_2024.csv",
+      "subset_sha256": "83bc702807b56937c13146b5894418d47457993b7e19e3b0ee437d2c8f9386a4",
+      "rows_copied": 63
+    },
+    "2025": {
+      "source": "results/shoreline_pipeline/monthly_v1/roi_c12_jps_142_west_arc/2025/measurements.csv",
+      "source_sha256": "94a264172cdcf18872354901c154a9bc0b2ed4ca5423583d94e8352b5b562772",
+      "subset": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/measurements_2025.csv",
+      "subset_sha256": "6292f8d6498d19cb6ed63aa8d06b9eddc64861cf727b16cdce7282c40f4ac163",
+      "rows_copied": 69
+    }
+  },
+  "holdout_2025_note": "Baris asal 2025 bagi T1-T3 disalin tanpa perubahan nilai atau susunan.",
+  "registration": {
+    "id": "roi_c12_jps_142_west_arc_t1_t3",
+    "name": "Pantai Teluk Mak Nik (Lengkung Barat, T1-T3)",
+    "input_prefix": "ROI_C12_JPS_142_WEST_ARC_FAST_V1",
+    "base_config": "configs/coastsat/jps_batch_2024_v1/roi_c12_jps_142.json",
+    "reference": "data/coastsat/roi_c12_jps_142_west_arc_seed_2024/reference.geojson",
+    "transects": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/transects_300m.geojson",
+    "existing_inputs": {
+      "2024": "ROI_C12_JPS_142_WEST_ARC_FAST_V1_2024"
+    },
+    "existing_measurements": {
+      "2020": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/measurements_2020.csv",
+      "2021": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/measurements_2021.csv",
+      "2022": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/measurements_2022.csv",
+      "2023": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/measurements_2023.csv",
+      "2024": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/measurements_2024.csv",
+      "2025": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/measurements_2025.csv"
+    },
+    "subset_reason": "T4 dikeluarkan kerana sambungan T3-T4 merentasi air dan memintas lengkung utara pantai pada imej 18 Jun dan 11 September 2024. T5 dikeluarkan kerana liputan kurang daripada enam bulan sah pada 2021-2025.",
+    "review_audit": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/subset_record.json"
+  }
+}

@@ -529,6 +529,154 @@
         "2025": "results/shoreline_pipeline/monthly_v1/roi_c11_jps_134/2025/measurements.csv"
       },
       "review_audit": "data/coastsat/roi_c11_jps_134_t5_review/contour_audit.json"
+    },
+    {
+      "id": "roi_c12_jps_142",
+      "name": "Pantai Teluk Mak Nik",
+      "input_prefix": "ROI_C12_JPS_142_FAST_V1",
+      "base_config": "configs/coastsat/jps_batch_2024_v1/roi_c12_jps_142.json",
+      "reference": "data/coastsat/roi_c12_jps_142_seed_2024/reference.geojson",
+      "transects": "data/coastsat/roi_c12_jps_142_seed_2024/transects_300m.geojson",
+      "existing_inputs": {
+        "2024": "JPS_BATCH_ROI_C12_JPS_142_2024_V1"
+      }
+    },
+    {
+      "id": "roi_c12_jps_143",
+      "name": "Utara Muara Sungai Kemaman",
+      "input_prefix": "ROI_C12_JPS_143_FAST_V1",
+      "base_config": "configs/coastsat/jps_batch_2024_v1/roi_c12_jps_143.json",
+      "reference": "data/coastsat/roi_c12_jps_143_seed_2024/reference.geojson",
+      "transects": "data/coastsat/roi_c12_jps_143_seed_2024/transects_300m.geojson",
+      "existing_inputs": {
+        "2024": "JPS_BATCH_ROI_C12_JPS_143_2024_V1"
+      }
+    },
+    {
+      "id": "roi_c1_jps_001",
+      "name": "Pantai Teluk Budu (Barat JPS 001)",
+      "input_prefix": "ROI_C1_JPS_001_FAST_V1",
+      "base_config": "configs/coastsat/jps_batch_2024_v1/roi_c1_jps_001.json",
+      "reference": "data/coastsat/roi_c1_jps_001_seed_2024/reference.geojson",
+      "transects": "data/coastsat/roi_c1_jps_001_seed_2024/transects_300m.geojson",
+      "existing_inputs": {
+        "2024": "JPS_BATCH_ROI_C1_JPS_001_2024_V1"
+      }
+    },
+    {
+      "id": "roi_c1_jps_001_t1_t3",
+      "name": "Pantai Teluk Budu (Barat JPS 001, T1-T3)",
+      "input_prefix": "ROI_C1_JPS_001_FAST_V1",
+      "base_config": "configs/coastsat/jps_batch_2024_v1/roi_c1_jps_001.json",
+      "reference": "data/coastsat/roi_c1_jps_001_seed_2024/reference.geojson",
+      "transects": "data/coastsat/roi_c1_jps_001_t1_t3/transects_300m.geojson",
+      "existing_inputs": {
+        "2024": "JPS_BATCH_ROI_C1_JPS_001_2024_V1"
+      },
+      "existing_measurements": {
+        "2020": "data/coastsat/roi_c1_jps_001_t1_t3/measurements_2020.csv",
+        "2021": "data/coastsat/roi_c1_jps_001_t1_t3/measurements_2021.csv",
+        "2022": "data/coastsat/roi_c1_jps_001_t1_t3/measurements_2022.csv",
+        "2023": "data/coastsat/roi_c1_jps_001_t1_t3/measurements_2023.csv",
+        "2024": "data/coastsat/roi_c1_jps_001_t1_t3/measurements_2024.csv",
+        "2025": "data/coastsat/roi_c1_jps_001_t1_t3/measurements_2025.csv"
+      },
+      "subset_reason": "T4 dikeluarkan kerana liputan di bawah enam bulan pada 2020-2024. T5 dikeluarkan kerana sambungan T3-T5 memintas selekoh melalui air cetek dan melintasi kawasan pangkal pemecah ombak.",
+      "review_audit": "data/coastsat/roi_c1_jps_001_t1_t3/subset_record.json"
+    },
+    {
+      "id": "roi_c10_jps_133",
+      "name": "Utara Muara Sungai Kerteh",
+      "input_prefix": "ROI_C10_JPS_133_FAST_V1",
+      "base_config": "configs/coastsat/jps_batch_2024_v1/roi_c10_jps_133.json",
+      "reference": "data/coastsat/roi_c10_jps_133_seed_2024/reference.geojson",
+      "transects": "data/coastsat/roi_c10_jps_133_seed_2024/transects_300m.geojson",
+      "existing_inputs": {
+        "2024": "JPS_BATCH_ROI_C10_JPS_133_2024_V1"
+      }
+    },
+    {
+      "id": "roi_c8_jps_083_south_redraw",
+      "name": "Pantai Selatan Muara Mercang (Sekitar T5)",
+      "input_prefix": "ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1",
+      "base_config": "configs/coastsat/jps_batch_2024_v1/roi_c8_jps_083.json",
+      "reference": "data/coastsat/roi_c8_jps_083_south_redraw_seed_2024/reference.geojson",
+      "transects": "data/coastsat/roi_c8_jps_083_south_redraw_seed_2024/transects_300m.geojson",
+      "existing_inputs": {
+        "2024": "ROI_C8_JPS_083_SOUTH_REDRAW_FAST_V1_2024"
+      }
+    },
+    {
+      "id": "roi_c9_jps_109_t4_beach",
+      "name": "Pantai Teluk Lipat (Segmen T4)",
+      "input_prefix": "ROI_C9_JPS_109_T4_BEACH_FAST_V1",
+      "base_config": "configs/coastsat/jps_batch_2024_v1/roi_c9_jps_109.json",
+      "reference": "data/coastsat/roi_c9_jps_109_t4_beach_seed_2024/reference.geojson",
+      "transects": "data/coastsat/roi_c9_jps_109_t4_beach_seed_2024/transects_300m.geojson",
+      "existing_inputs": {
+        "2024": "ROI_C9_JPS_109_T4_BEACH_FAST_V1_2024"
+      }
+    },
+    {
+      "id": "roi_c12_jps_142_west_arc",
+      "name": "Pantai Teluk Mak Nik (Lengkung Barat)",
+      "input_prefix": "ROI_C12_JPS_142_WEST_ARC_FAST_V1",
+      "base_config": "configs/coastsat/jps_batch_2024_v1/roi_c12_jps_142.json",
+      "reference": "data/coastsat/roi_c12_jps_142_west_arc_seed_2024/reference.geojson",
+      "transects": "data/coastsat/roi_c12_jps_142_west_arc_seed_2024/transects_300m.geojson",
+      "existing_inputs": {
+        "2024": "ROI_C12_JPS_142_WEST_ARC_FAST_V1_2024"
+      }
+    },
+    {
+      "id": "roi_c12_jps_142_west_arc_t1_t3",
+      "name": "Pantai Teluk Mak Nik (Lengkung Barat, T1-T3)",
+      "input_prefix": "ROI_C12_JPS_142_WEST_ARC_FAST_V1",
+      "base_config": "configs/coastsat/jps_batch_2024_v1/roi_c12_jps_142.json",
+      "reference": "data/coastsat/roi_c12_jps_142_west_arc_seed_2024/reference.geojson",
+      "transects": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/transects_300m.geojson",
+      "existing_inputs": {
+        "2024": "ROI_C12_JPS_142_WEST_ARC_FAST_V1_2024"
+      },
+      "existing_measurements": {
+        "2020": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/measurements_2020.csv",
+        "2021": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/measurements_2021.csv",
+        "2022": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/measurements_2022.csv",
+        "2023": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/measurements_2023.csv",
+        "2024": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/measurements_2024.csv",
+        "2025": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/measurements_2025.csv"
+      },
+      "subset_reason": "T4 dikeluarkan kerana sambungan T3-T4 merentasi air dan memintas lengkung utara pantai pada imej 18 Jun dan 11 September 2024. T5 dikeluarkan kerana liputan kurang daripada enam bulan sah pada 2021-2025.",
+      "review_audit": "data/coastsat/roi_c12_jps_142_west_arc_t1_t3/subset_record.json"
+    },
+    {
+      "id": "roi_c8_jps_083_south_guide",
+      "name": "Pantai Selatan Muara Mercang (P1-P5)",
+      "input_prefix": "ROI_C8_JPS_083_SOUTH_GUIDE_FAST_V1",
+      "base_config": "configs/coastsat/jps_batch_2024_v1/roi_c8_jps_083.json",
+      "reference": "data/coastsat/roi_c8_jps_083_south_guide_seed_2024/reference.geojson",
+      "transects": "data/coastsat/roi_c8_jps_083_south_guide_seed_2024/transects_300m.geojson",
+      "existing_inputs": {
+        "2024": "ROI_C8_JPS_083_SOUTH_GUIDE_FAST_V1_2024"
+      },
+      "review_audit": "results/coastsat_diagnostics/roi083_south_guide/geometry_audit.json"
+    },
+    {
+      "id": "roi_c9_jps_109_t4_local",
+      "name": "Pantai Teluk Lipat (Segmen T4 Setempat)",
+      "input_prefix": "ROI_C9_JPS_109_T4_LOCAL_FAST_V1",
+      "base_config": "configs/coastsat/jps_batch_2024_v1/roi_c9_jps_109.json",
+      "reference": "results/coastsat_diagnostics/jps109_t4_local_screen/reference.geojson",
+      "transects": "results/coastsat_diagnostics/jps109_t4_local_screen/transects_300m.geojson",
+      "existing_inputs": {
+        "2020": "ROI_C9_JPS_109_T4_LOCAL_FAST_V1_2020",
+        "2021": "ROI_C9_JPS_109_T4_LOCAL_FAST_V1_2021",
+        "2022": "ROI_C9_JPS_109_T4_LOCAL_FAST_V1_2022",
+        "2023": "ROI_C9_JPS_109_T4_LOCAL_FAST_V1_2023",
+        "2024": "ROI_C9_JPS_109_T4_LOCAL_FAST_V1_2024",
+        "2025": "ROI_C9_JPS_109_T4_LOCAL_FAST_V1_2025"
+      },
+      "review_audit": "results/coastsat_diagnostics/jps109_t4_local_screen/screen_summary.json"
     }
   ]
 }

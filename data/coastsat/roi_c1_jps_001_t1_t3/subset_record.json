@@ -1,0 +1,132 @@
+{
+  "parent_site": "roi_c1_jps_001",
+  "site_id": "roi_c1_jps_001_t1_t3",
+  "retained_transects": [
+    1,
+    2,
+    3
+  ],
+  "minimum_valid_months": 6,
+  "excluded_transects": {
+    "4": {
+      "reason": "Liputan di bawah enam bulan sah.",
+      "years_below_threshold": {
+        "2020": 2,
+        "2021": 4,
+        "2022": 2,
+        "2023": 4,
+        "2024": 0
+      }
+    },
+    "5": {
+      "reason": "Sambungan T3-T5 memintas selekoh pantai melalui air cetek dan melintasi kawasan pangkal pemecah ombak pada kedua-dua imej Sentinel-2."
+    }
+  },
+  "coverage": {
+    "2020": {
+      "1": 10,
+      "2": 10,
+      "3": 10,
+      "4": 2,
+      "5": 11
+    },
+    "2021": {
+      "1": 9,
+      "2": 10,
+      "3": 10,
+      "4": 4,
+      "5": 10
+    },
+    "2022": {
+      "1": 11,
+      "2": 11,
+      "3": 11,
+      "4": 2,
+      "5": 11
+    },
+    "2023": {
+      "1": 12,
+      "2": 12,
+      "3": 12,
+      "4": 4,
+      "5": 12
+    },
+    "2024": {
+      "1": 11,
+      "2": 11,
+      "3": 11,
+      "4": 0,
+      "5": 12
+    },
+    "2025": {
+      "1": 10,
+      "2": 9,
+      "3": 9,
+      "4": 6,
+      "5": 10
+    }
+  },
+  "geometry_check": {
+    "assessment": "T1-T2 dan T2-T3 mengikuti jalur pasir berterusan di sebelah barat pemecah ombak.",
+    "overlay": "results/coastsat_diagnostics/jps_001_t1_t2_t3_t5_geometry/transects_overlay.png",
+    "overlay_sha256": "931bdaaa03d10300b8837c7a2a71b7587e684ff14bc176fdac5f252e9c69b895",
+    "diagnostic": "results/coastsat_diagnostics/jps_001_t1_t2_t3_t5_geometry/geometry_measurements.json",
+    "diagnostic_sha256": "4ab430d31a155a50c6c8059bda1eedcfdffd7373272d271d7b0e86aabfe52893"
+  },
+  "original_files_sha256": {
+    "data/coastsat/roi_c1_jps_001_seed_2024/reference.geojson": "909a35fc309fd580ca44340c6049e0e7bf62d35bc676d253f554f5e3bf30b19d",
+    "data/coastsat/roi_c1_jps_001_seed_2024/transects_300m.geojson": "81ea96c24aa68f8d2f8b36d358547fa147fe409933ab2faa897072460a5b03eb",
+    "results/shoreline_pipeline/monthly_v1/roi_c1_jps_001/protocol.json": "96df63b91567405736abc58c476fc4804db600ca951aa17c98669043c3904842",
+    "results/shoreline_pipeline/monthly_v1/roi_c1_jps_001/2020/measurements.csv": "e7538018b45c8ab33f3a8d09cd8c3b7fe1a36e518da98741b5d9ce61a5aca3a6",
+    "results/shoreline_pipeline/monthly_v1/roi_c1_jps_001/2021/measurements.csv": "210663a97983fb1e61dd543c339fc315106c2af50b7b643d9f01e308b20f8902",
+    "results/shoreline_pipeline/monthly_v1/roi_c1_jps_001/2022/measurements.csv": "f47348fb10c96e22b0fd5f290b2700c55b2ab09f3feb3263236d37a533e8d55c",
+    "results/shoreline_pipeline/monthly_v1/roi_c1_jps_001/2023/measurements.csv": "c1c620fe09f8c395af8eb361bced27d22d6e5d86311c2dac211fa88e64d95403",
+    "results/shoreline_pipeline/monthly_v1/roi_c1_jps_001/2024/measurements.csv": "5ff3674a7cd8940fb4d9e95a19596646543d258a082fcb4d72aa53cb093e7e30",
+    "results/shoreline_pipeline/monthly_v1/roi_c1_jps_001/2025/measurements.csv": "ddedffb4636c9aff7fa1c437d37032b8f721066f1e9a0ae81f7112e43c597ad6"
+  },
+  "measurements": {
+    "2020": {
+      "source": "results/shoreline_pipeline/monthly_v1/roi_c1_jps_001/2020/measurements.csv",
+      "source_sha256": "e7538018b45c8ab33f3a8d09cd8c3b7fe1a36e518da98741b5d9ce61a5aca3a6",
+      "rows_copied": 108,
+      "subset": "data/coastsat/roi_c1_jps_001_t1_t3/measurements_2020.csv",
+      "subset_sha256": "67a9f0551e20b2e83c52b10416b46fcc9641cef4763c8e2c8ced6e1905ee5b4a"
+    },
+    "2021": {
+      "source": "results/shoreline_pipeline/monthly_v1/roi_c1_jps_001/2021/measurements.csv",
+      "source_sha256": "210663a97983fb1e61dd543c339fc315106c2af50b7b643d9f01e308b20f8902",
+      "rows_copied": 90,
+      "subset": "data/coastsat/roi_c1_jps_001_t1_t3/measurements_2021.csv",
+      "subset_sha256": "6b632d6057069142a032c94aa06e037567d53ffb6955ce4dd33719fa05efbcdc"
+    },
+    "2022": {
+      "source": "results/shoreline_pipeline/monthly_v1/roi_c1_jps_001/2022/measurements.csv",
+      "source_sha256": "f47348fb10c96e22b0fd5f290b2700c55b2ab09f3feb3263236d37a533e8d55c",
+      "rows_copied": 78,
+      "subset": "data/coastsat/roi_c1_jps_001_t1_t3/measurements_2022.csv",
+      "subset_sha256": "dc9ae7b5387ebdd45506e41351a9cdbc22d8e22e084a5eead881e75140babd0c"
+    },
+    "2023": {
+      "source": "results/shoreline_pipeline/monthly_v1/roi_c1_jps_001/2023/measurements.csv",
+      "source_sha256": "c1c620fe09f8c395af8eb361bced27d22d6e5d86311c2dac211fa88e64d95403",
+      "rows_copied": 114,
+      "subset": "data/coastsat/roi_c1_jps_001_t1_t3/measurements_2023.csv",
+      "subset_sha256": "51b57536e6e7ae376118fb587c128a925e35d214f9ac1659ace253609270a234"
+    },
+    "2024": {
+      "source": "results/shoreline_pipeline/monthly_v1/roi_c1_jps_001/2024/measurements.csv",
+      "source_sha256": "5ff3674a7cd8940fb4d9e95a19596646543d258a082fcb4d72aa53cb093e7e30",
+      "rows_copied": 114,
+      "subset": "data/coastsat/roi_c1_jps_001_t1_t3/measurements_2024.csv",
+      "subset_sha256": "a7e1da0a0e4d61d7a925789b564b6c2cd5eab9948b121aa44c8b5c81310bd16c"
+    },
+    "2025": {
+      "source": "results/shoreline_pipeline/monthly_v1/roi_c1_jps_001/2025/measurements.csv",
+      "source_sha256": "ddedffb4636c9aff7fa1c437d37032b8f721066f1e9a0ae81f7112e43c597ad6",
+      "rows_copied": 81,
+      "subset": "data/coastsat/roi_c1_jps_001_t1_t3/measurements_2025.csv",
+      "subset_sha256": "605f21d823638f0d7df91799444bb24b6330614f8f8e6106644ec658f82cbd6a"
+    }
+  },
+  "holdout_2025_note": "Ukuran asal 2025 disalin untuk T1-T3 sahaja."
+}

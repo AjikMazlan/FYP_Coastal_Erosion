@@ -1,0 +1,18 @@
+{
+  "name": "Holdout_2025",
+  "scores": {
+    "LinearRegression": {
+      "N": 5,
+      "MAE_m": 3.0272011099999787,
+      "MSE_m2": 14.32904583409219,
+      "RMSE_m": 3.7853726149604072
+    },
+    "NoChangeBaseline": {
+      "N": 5,
+      "MAE_m": 1.9856790999999903,
+      "MSE_m2": 5.864166371404394,
+      "RMSE_m": 2.421604090557413
+    }
+  },
+  "lr_worse_than_baseline": true
+}
